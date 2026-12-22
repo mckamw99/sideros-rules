@@ -56,66 +56,66 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 <div class="hero">
   <div class="hero-eyebrow">Sideros / Astrolan — Player Reference</div>
   <h1 class="hero-title">Combat Rules</h1>
-  <p class="hero-sub">How encounters work — Pulses, Moments, action economy, Vitality, and what happens when things go wrong.</p>
+  <p class="hero-sub">How encounters work — rounds, turns, action economy, hit points, and what happens when things go wrong.</p>
 </div>
 <div class="nav-strip">
   <button class="nav-btn active" onclick="show('structure',this)">Structure</button>
   <button class="nav-btn" onclick="show('actions',this)">Actions</button>
-  <button class="nav-btn" onclick="show('strikes',this)">Strike Resonances</button>
+  <button class="nav-btn" onclick="show('strikes',this)">Attack rolls</button>
   <button class="nav-btn" onclick="show('movement',this)">Movement</button>
-  <button class="nav-btn" onclick="show('vitality',this)">Vitality & Dying</button>
-  <button class="nav-btn" onclick="show('working',this)">Weaving in Combat</button>
+  <button class="nav-btn" onclick="show('vitality',this)">Hit points & Dying</button>
+  <button class="nav-btn" onclick="show('working',this)">Spellcasting in Combat</button>
   <button class="nav-btn" onclick="show('special',this)">Special Situations</button>
 </div>
 
 <!-- STRUCTURE -->
 <div class="panel active" id="panel-structure"><div class="wrap">
-  <div class="sec">The Pulse — The Basic Unit of Combat</div>
-  <p class="lore">Combat in Sideros is measured in Pulses — the heartbeat of an encounter. Each Pulse, every combatant takes one <strong>Moment</strong>: a window of action in which they can move, act, and react. Pulses continue until the encounter ends — by one side's defeat, surrender, flight, or resolution through other means.</p>
-  <p class="lore">A Pulse lasts approximately 6 seconds of in-world time. This is not meant to be simulated precisely — it is a dramatic unit, and the Game Master describes events within it as whatever serves the scene.</p>
+  <div class="sec">The round — The Basic Unit of Combat</div>
+  <p class="lore">Combat in Sideros is measured in rounds — the heartbeat of an encounter. Each round, every combatant takes one <strong>Turn</strong>: a window of action in which they can move, act, and react. Rounds continue until the encounter ends — by one side's defeat, surrender, flight, or resolution through other means.</p>
+  <p class="lore">A round lasts approximately 6 seconds of in-world time. This is not meant to be simulated precisely — it is a dramatic unit, and the Game Master describes events within it as whatever serves the scene.</p>
 
   <div class="flow">
-    <div class="flow-step"><span class="fs-num">Step 1</span><div class="fs-name">Pulse Order</div><div class="fs-desc">All combatants roll d20 + Swiftness modifier. Highest acts first.</div></div>
-    <div class="flow-step"><span class="fs-num">Step 2</span><div class="fs-name">Moments</div><div class="fs-desc">Each combatant takes their Moment in order, highest to lowest.</div></div>
-    <div class="flow-step"><span class="fs-num">Step 3</span><div class="fs-name">Reflexes</div><div class="fs-desc">Reflex actions occur in response to triggers during others' Moments.</div></div>
-    <div class="flow-step"><span class="fs-num">Step 4</span><div class="fs-name">End of Pulse</div><div class="fs-desc">Duration effects tick. Conditions check. Sustained Resonances checked.</div></div>
-    <div class="flow-step"><span class="fs-num">Step 5</span><div class="fs-name">New Pulse</div><div class="fs-desc">New Pulse Order rolled. Process repeats.</div></div>
+    <div class="flow-step"><span class="fs-num">Step 1</span><div class="fs-name">Initiative</div><div class="fs-desc">All combatants roll d20 + Dexterity modifier. Highest acts first.</div></div>
+    <div class="flow-step"><span class="fs-num">Step 2</span><div class="fs-name">Turns</div><div class="fs-desc">Each combatant takes their turn in order, highest to lowest.</div></div>
+    <div class="flow-step"><span class="fs-num">Step 3</span><div class="fs-name">Reactions</div><div class="fs-desc">Reaction actions occur in response to triggers during others' turns.</div></div>
+    <div class="flow-step"><span class="fs-num">Step 4</span><div class="fs-name">End of round</div><div class="fs-desc">Duration effects tick. Conditions check. Concentration checked.</div></div>
+    <div class="flow-step"><span class="fs-num">Step 5</span><div class="fs-name">New round</div><div class="fs-desc">New Initiative rolled. Process repeats.</div></div>
     <div class="flow-step" style="display:flex;align-items:center;justify-content:center"><span style="font-size:20px;color:var(--gold-dim)">↺</span></div>
   </div>
 
-  <div class="sec">Pulse Order — How Initiative Works</div>
+  <div class="sec">Initiative — How Initiative Works</div>
   <div class="rule-block">
-    <span class="rb-label">Rolling Pulse Order</span>
-    <div class="rb-text">At the start of each Pulse, every combatant rolls d20 and adds their Swiftness modifier. The Game Master may also add the Mastery Bonus for creatures of significant threat. Ties are broken by: higher Swiftness modifier, then higher Fate Number, then the Game Master's decision.<br><br>
-    <strong>Pulse Order resets each Pulse</strong> — it is not fixed for the entire encounter. A character might act first in Pulse 1 and fourth in Pulse 2. This reflects the dynamic, flowing nature of real combat.</div>
+    <span class="rb-label">Rolling Initiative</span>
+    <div class="rb-text">At the start of each round, every combatant rolls d20 and adds their Dexterity modifier. The Game Master may also add the Proficiency Bonus for creatures of significant threat. Ties are broken by: higher Dexterity modifier, then higher Fate Number, then the Game Master's decision.<br><br>
+    <strong>Initiative resets each round</strong> — it is not fixed for the entire encounter. A character might act first in round 1 and fourth in round 2. This reflects the dynamic, flowing nature of real combat.</div>
   </div>
   <div class="rule-block">
     <span class="rb-label">Surprise</span>
-    <div class="rb-text">If one side is unaware of the other when combat begins, that side does not act in the first Pulse — they spend it becoming aware of the threat. Characters and creatures with the <strong>Feral Instinct</strong> trait (Beast-Kin), <strong>Helm of Awareness</strong> Infusion, or similar abilities cannot be surprised.</div>
+    <div class="rb-text">If one side is unaware of the other when combat begins, that side does not act in the first round — they spend it becoming aware of the threat. Characters and creatures with the <strong>Feral Instinct</strong> trait (Beast-Kin), <strong>Helm of Awareness</strong> Infusion, or similar abilities cannot be surprised.</div>
   </div>
 
-  <div class="sec">Your Moment — What You Can Do</div>
-  <p class="lore">On your Moment, you have access to three categories of action:</p>
+  <div class="sec">Your turn — What You Can Do</div>
+  <p class="lore">On your turn, you have access to three categories of action:</p>
   <div class="action-grid">
     <div class="action-card">
-      <div class="ac-name">The Act</div>
-      <span class="ac-cost">1 per Moment (some features grant 2)</span>
-      <div class="ac-text">Your primary action. Strike, Weave a Working, Dash, Disengage, Grapple, Help an ally, Use an Item, Search, or any other significant action. <strong>The Act is the most valuable resource on your Moment.</strong></div>
+      <div class="ac-name">The action</div>
+      <span class="ac-cost">1 per turn (some features grant 2)</span>
+      <div class="ac-text">Your primary action. Strike, cast a spell, Dash, Disengage, Grapple, Help an ally, Use an Item, Search, or any other significant action. <strong>The action is the most valuable resource on your turn.</strong></div>
     </div>
     <div class="action-card">
-      <div class="ac-name">The Instinct</div>
-      <span class="ac-cost">1 per Moment</span>
-      <div class="ac-text">Your secondary action — faster, smaller, or supplementary. Draw a weapon, activate a Path feature, drink a potion, make one additional unarmed strike, direct a companion. <strong>Many Path features cost an Instinct rather than an Act.</strong></div>
+      <div class="ac-name">The bonus action</div>
+      <span class="ac-cost">1 per turn</span>
+      <div class="ac-text">Your secondary action — faster, smaller, or supplementary. Draw a weapon, activate a class feature, drink a potion, make one additional unarmed strike, direct a companion. <strong>Many class features cost a bonus action rather than an action.</strong></div>
     </div>
     <div class="action-card">
       <div class="ac-name">Movement</div>
-      <span class="ac-cost">Up to Speed per Moment (can split)</span>
-      <div class="ac-text">Move up to your speed. You can split movement before and after your Act. Difficult terrain costs 2 ft of movement per 1 ft traveled. <strong>Movement is not an action — it does not cost your Act or Instinct.</strong></div>
+      <span class="ac-cost">Up to Speed per turn (can split)</span>
+      <div class="ac-text">Move up to your speed. You can split movement before and after your action. Difficult terrain costs 2 ft of movement per 1 ft traveled. <strong>Movement is not an action — it does not cost your action or bonus action.</strong></div>
     </div>
     <div class="action-card">
-      <div class="ac-name">The Reflex</div>
-      <span class="ac-cost">1 per Pulse (triggers on others' Moments)</span>
-      <div class="ac-text">Triggered by a specific event during another creature's Moment — a Reflex Strike when an enemy leaves your reach, a defensive Path feature, a Fated Bond ability. <strong>You only get 1 Reflex per Pulse total.</strong> Choose carefully what to spend it on.</div>
+      <div class="ac-name">The reaction</div>
+      <span class="ac-cost">1 per round (triggers on others' turns)</span>
+      <div class="ac-text">Triggered by a specific event during another creature's turn — an opportunity attack when an enemy leaves your reach, a defensive class feature, a Fated Bond ability. <strong>You only get 1 reaction per round total.</strong> Choose carefully what to spend it on.</div>
     </div>
   </div>
 
@@ -130,63 +130,63 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
   <div class="sec">Full Action List</div>
   <table class="data-table">
     <tr><th>Action</th><th>Cost</th><th>Effect</th></tr>
-    <tr><td>Strike</td><td>Act</td><td>Make one or more Strike Resonances against a target. Path features determine how many. Default: 1 Strike Resonance.</td></tr>
-    <tr><td>Weave a Working</td><td>Act (or Instinct for some)</td><td>Expend an Aetheric Thread and Weave a prepared Working. Working Threshold = 8 + Mastery Bonus + Weaving Attribute modifier.</td></tr>
-    <tr><td>Dash</td><td>Act</td><td>Gain additional movement equal to your speed this Moment. Total movement this Moment = Speed × 2.</td></tr>
-    <tr><td>Disengage</td><td>Act</td><td>Move this Moment without provoking Reflex Strikes. Does not prevent Reflex Strikes from others' special abilities — only from the base movement trigger.</td></tr>
-    <tr><td>Dodge</td><td>Act</td><td>All Strike Resonances against you have Resonant Discord until your next Moment. You have Resonant Fortune on Swiftness Warding Resonances. Ends if you are Resonance-Locked or fall prone.</td></tr>
-    <tr><td>Help</td><td>Act</td><td>Grant one ally Resonant Fortune on their next Active Resonance or Strike Resonance against one target you can reach or threaten. The benefit is used before your next Moment or it is lost.</td></tr>
-    <tr><td>Grapple</td><td>Act (part of Strike)</td><td>Make a Forcefulness Active Resonance contested by the target's Forcefulness or Swiftness Active Resonance. On success: target is Grappled (speed 0, you can drag them). Ends if you release, are incapacitated, or target breaks free (Act, same contested check).</td></tr>
-    <tr><td>Shove</td><td>Act (part of Strike)</td><td>Forcefulness Active Resonance contested by Forcefulness or Swiftness. On success: target pushed 10 ft or knocked prone (your choice). Can only target creatures up to one size larger than you.</td></tr>
-    <tr><td>Search</td><td>Act</td><td>Make a Perception or Investigation Active Resonance to locate something hidden, obscured, or concealed. The Game Master sets the Threshold.</td></tr>
-    <tr><td>Use Object</td><td>Act (or Instinct for simple items)</td><td>Activate an item with a defined use — drink a potion, activate an Aetheric Artifact, use a tool. Simple draws/stows cost only an Instinct.</td></tr>
-    <tr><td>Ready</td><td>Act + Reflex</td><td>Declare a trigger and an action. When the trigger occurs before your next Moment, use your Reflex to take the readied action. If the trigger doesn't occur, the Act is spent and nothing happens.</td></tr>
-    <tr><td>Improvise</td><td>Act</td><td>Do something not on this list. The Game Master adjudicates whether it's possible, what roll (if any) is required, and what the consequence is. Sideros actively encourages improvised actions.</td></tr>
+    <tr><td>Strike</td><td>Action</td><td>Make one or more attack rolls against a target. Class features determine how many. Default: 1 attack roll.</td></tr>
+    <tr><td>Cast a spell</td><td>Action (or bonus action for some)</td><td>Expend a spell slot and cast a prepared spell. Spell save DC = 8 + Proficiency Bonus + spellcasting ability modifier.</td></tr>
+    <tr><td>Dash</td><td>Action</td><td>Gain additional movement equal to your speed this turn. Total movement this turn = Speed × 2.</td></tr>
+    <tr><td>Disengage</td><td>Action</td><td>Move this turn without provoking opportunity attacks. Does not prevent opportunity attacks from others' special abilities — only from the base movement trigger.</td></tr>
+    <tr><td>Dodge</td><td>Action</td><td>All attack rolls against you have Disadvantage until your next turn. You have Advantage on Dexterity saving throws. Ends if you are Resonance-Locked or fall prone.</td></tr>
+    <tr><td>Help</td><td>Action</td><td>Grant one ally Advantage on their next ability check or attack roll against one target you can reach or threaten. The benefit is used before your next turn or it is lost.</td></tr>
+    <tr><td>Grapple</td><td>Action (part of Strike)</td><td>Make a Strength check contested by the target's Strength or Dexterity check. On success: target is Grappled (speed 0, you can drag them). Ends if you release, are incapacitated, or target breaks free (action, same contested check).</td></tr>
+    <tr><td>Shove</td><td>Action (part of Strike)</td><td>Strength check contested by Strength or Dexterity. On success: target pushed 10 ft or knocked prone (your choice). Can only target creatures up to one size larger than you.</td></tr>
+    <tr><td>Search</td><td>Action</td><td>Make a Perception or Investigation check to locate something hidden, obscured, or concealed. The Game Master sets the DC.</td></tr>
+    <tr><td>Use Object</td><td>Action (or bonus action for simple items)</td><td>Activate an item with a defined use — drink a potion, activate a magic item, use a tool. Simple draws/stows cost only a bonus action.</td></tr>
+    <tr><td>Ready</td><td>Action + reaction</td><td>Declare a trigger and an action. When the trigger occurs before your next turn, use your reaction to take the readied action. If the trigger doesn't occur, the action is spent and nothing happens.</td></tr>
+    <tr><td>Improvise</td><td>Action</td><td>Do something not on this list. The Game Master adjudicates whether it's possible, what roll (if any) is required, and what the consequence is. Sideros actively encourages improvised actions.</td></tr>
   </table>
 
-  <div class="sec">The Act vs. Instinct Distinction</div>
-  <p class="lore">The difference between Act and Instinct is not speed — it is <em>weight</em>. An Act is the thing that defines your Moment. An Instinct is what you do in the margin of an Act. Some Path features convert Act-cost actions to Instinct-cost actions at higher Resonance Depths — this represents mastery, not shortcuts.</p>
+  <div class="sec">The action vs. Bonus action Distinction</div>
+  <p class="lore">The difference between action and bonus action is not speed — it is <em>weight</em>. An action is the thing that defines your turn. A bonus action is what you do in the margin of an action. Some class features convert action-cost actions to bonus action-cost actions at higher levels — this represents mastery, not shortcuts.</p>
 
   <div class="sec">Combat Surge (Solar Guard Feature)</div>
   <div class="rule-block">
-    <div class="rb-text">The Solar Guard's <strong>Combat Surge</strong> grants a second Act on their Moment, usable twice per Deep Attunement. This second Act can be any Act-cost action — another Strike, a Working, a Dash. It cannot be used to take a third Act if the first use of Combat Surge grants additional strikes through a Path feature that already scales.</div>
+    <div class="rb-text">The Solar Guard's <strong>Combat Surge</strong> grants a second action on their turn, usable twice per Long Rest. This second action can be any action-cost action — another Strike, a spell, a Dash. It cannot be used to take a third action if the first use of Combat Surge grants additional strikes through a class feature that already scales.</div>
   </div>
 </div></div>
 
 <!-- STRIKE RESONANCES -->
 <div class="panel" id="panel-strikes"><div class="wrap">
-  <div class="sec">How Strike Resonances Work</div>
+  <div class="sec">How attack rolls Work</div>
   <div class="rule-block">
-    <span class="rb-label">The Strike Resonance Roll</span>
-    <div class="rb-text"><strong>d20 + Mastery Bonus + Attribute modifier vs. Target's Guard Rating</strong><br><br>
-    The Attribute used depends on the weapon: Forcefulness for most melee weapons; Swiftness for finesse weapons and ranged attacks; Acuity for Workings that deal damage. Path features may specify a different attribute (the Rāśi-Siddha uses Attunement for Mantra Strikes; the Shadow-Blade Pact Scion-Pledged uses Resonance).<br><br>
-    <strong>Hit:</strong> Roll damage dice + the same attribute modifier. Add any bonuses from Path features, Infusions, or conditions.<br>
-    <strong>Miss:</strong> No damage. Some Path features and Gambits trigger on a miss.<br>
-    <strong>Critical Hit (natural 20):</strong> Roll all damage dice twice and add the results. Some Kindred and Path features add additional effects on a critical hit.</div>
+    <span class="rb-label">The attack roll Roll</span>
+    <div class="rb-text"><strong>d20 + Proficiency Bonus + ability modifier vs. Target's Armor Class</strong><br><br>
+    The ability used depends on the weapon: Strength for most melee weapons; Dexterity for finesse weapons and ranged attacks; Intelligence for spells that deal damage. Class features may specify a different ability (the Rāśi-Siddha uses Wisdom for Mantra attacks; the Shadow-Blade Pact Scion-Pledged uses Charisma).<br><br>
+    <strong>Hit:</strong> Roll damage dice + the same attribute modifier. Add any bonuses from class features, Infusions, or conditions.<br>
+    <strong>Miss:</strong> No damage. Some class features and Gambits trigger on a miss.<br>
+    <strong>Critical Hit (natural 20):</strong> Roll all damage dice twice and add the results. Some Kindred and class features add additional effects on a critical hit.</div>
   </div>
 
-  <div class="sec">Guard Rating — How Defence Works</div>
+  <div class="sec">Armor Class — How Defence Works</div>
   <div class="rule-block">
-    <div class="rb-text">Guard Rating represents how difficult a creature is to land a meaningful blow on — a combination of armor, Swiftness, and Aetheric protection.<br><br>
-    <strong>Unarmored:</strong> Guard Rating = 10 + Swiftness modifier<br>
-    <strong>Light Armor:</strong> Guard Rating = armor value + Swiftness modifier<br>
-    <strong>Medium Armor:</strong> Guard Rating = armor value + Swiftness modifier (max +2)<br>
-    <strong>Heavy Armor:</strong> Guard Rating = armor value (fixed, no Swiftness)<br>
-    <strong>Shield:</strong> +2 Guard Rating<br><br>
-    Some Kindred traits (Dunmarim's natural Ore-hardening, Crab-Kin's carapace) provide natural Guard Rating that stacks with armor only if specifically stated.</div>
+    <div class="rb-text">Armor Class represents how difficult a creature is to land a meaningful blow on — a combination of armor, Dexterity, and Aetheric protection.<br><br>
+    <strong>Unarmored:</strong> Armor Class = 10 + Dexterity modifier<br>
+    <strong>Light Armor:</strong> Armor Class = armor value + Dexterity modifier<br>
+    <strong>Medium Armor:</strong> Armor Class = armor value + Dexterity modifier (max +2)<br>
+    <strong>Heavy Armor:</strong> Armor Class = armor value (fixed, no Dexterity)<br>
+    <strong>Shield:</strong> +2 Armor Class<br><br>
+    Some Kindred traits (Dunmarim's natural Ore-hardening, Crab-Kin's carapace) provide natural Armor Class that stacks with armor only if specifically stated.</div>
   </div>
 
-  <div class="sec">Resonant Fortune and Resonant Discord</div>
+  <div class="sec">Advantage and Disadvantage</div>
   <div class="rule-block">
-    <div class="rb-text"><strong>Resonant Fortune:</strong> Roll 2d20, take the higher result. Applies when conditions favor success — flanking, attacking a prone target, using a Gambit setup, having a Fated Bond advantage trigger.<br><br>
-    <strong>Resonant Discord:</strong> Roll 2d20, take the lower result. Applies when conditions work against you — attacking while prone, using a heavy weapon as a small creature, attacking a Dodging target, being Dread-Struck.<br><br>
-    <strong>Fortune and Discord cancel each other out</strong> — if a character has both simultaneously (from multiple different sources), they cancel and the character rolls one d20 normally. Multiple sources of Fortune don't stack; multiple sources of Discord don't stack.</div>
+    <div class="rb-text"><strong>Advantage:</strong> Roll 2d20, take the higher result. Applies when conditions favor success — flanking, attacking a prone target, using a Gambit setup, having a Fated Bond advantage trigger.<br><br>
+    <strong>Disadvantage:</strong> Roll 2d20, take the lower result. Applies when conditions work against you — attacking while prone, using a heavy weapon as a small creature, attacking a Dodging target, being Frightened.<br><br>
+    <strong>Advantage and Disadvantage cancel each other out</strong> — if a character has both simultaneously (from multiple different sources), they cancel and the character rolls one d20 normally. Multiple sources of Advantage don't stack; multiple sources of Disadvantage don't stack.</div>
   </div>
 
-  <div class="sec">Multiple Strike Resonances</div>
+  <div class="sec">Multiple attack rolls</div>
   <div class="rule-block">
-    <div class="rb-text">Some Paths grant multiple Strike Resonances per Act (Solar Guard Extra Strike at Depth 5, Blade-Singer Extra Strike at Depth 6, etc.). Each Strike Resonance is a separate roll against the target's Guard Rating. You can split strikes between multiple targets. You cannot split movement between strikes unless a specific feature grants this.<br><br>
-    <strong>Two-Weapon Fighting:</strong> If wielding two light weapons, you may make one additional Strike Resonance with your off-hand weapon as an Instinct (not an Act). Add no Attribute modifier to off-hand damage unless a feature specifically grants this.</div>
+    <div class="rb-text">Some classes grant multiple attack rolls per action (Solar Guard Extra Attack at level 5, Blade-Singer Extra Attack at level 6, etc.). Each attack roll is a separate roll against the target's Armor Class. You can split strikes between multiple targets. You cannot split movement between strikes unless a specific feature grants this.<br><br>
+    <strong>Two-Weapon Fighting:</strong> If wielding two light weapons, you may make one additional attack with your off-hand weapon as a bonus action (not an action). Add no ability modifier to off-hand damage unless a feature specifically grants this.</div>
   </div>
 </div></div>
 
@@ -198,94 +198,94 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
     <tr><td>Difficult terrain</td><td>Costs 2 ft of movement per 1 ft traveled — mud, rubble, shallow water, dense undergrowth.</td></tr>
     <tr><td>Standing from prone</td><td>Costs half your speed. If you don't have enough movement remaining, you cannot stand.</td></tr>
     <tr><td>Crawling</td><td>Difficult terrain — costs 2 ft per 1 ft. You are prone while crawling.</td></tr>
-    <tr><td>Climbing</td><td>Difficult terrain unless you have a climb speed. Surfaces requiring balance may need an Athletics Active Resonance.</td></tr>
-    <tr><td>Swimming</td><td>Difficult terrain unless you have a swim speed. Fully armored: Endurance Warding Resonance (Threshold 10) each Pulse or begin sinking.</td></tr>
-    <tr><td>Jumping (long)</td><td>Athletics Active Resonance or automatic: Forcefulness modifier × 3 ft running (Forcefulness modifier × 1.5 ft standing).</td></tr>
-    <tr><td>Jumping (high)</td><td>Automatically: 3 + Forcefulness modifier ft. Athletics Active Resonance can exceed this.</td></tr>
+    <tr><td>Climbing</td><td>Difficult terrain unless you have a climb speed. Surfaces requiring balance may need an Athletics check.</td></tr>
+    <tr><td>Swimming</td><td>Difficult terrain unless you have a swim speed. Fully armored: Constitution saving throw (DC 10) each round or begin sinking.</td></tr>
+    <tr><td>Jumping (long)</td><td>Athletics check or automatic: Strength modifier × 3 ft running (Strength modifier × 1.5 ft standing).</td></tr>
+    <tr><td>Jumping (high)</td><td>Automatically: 3 + Strength modifier ft. Athletics check can exceed this.</td></tr>
     <tr><td>Moving through enemy space</td><td>Possible only by Disengaging first, or if the enemy is two or more sizes larger/smaller than you.</td></tr>
     <tr><td>Moving through ally space</td><td>Always possible but it counts as difficult terrain.</td></tr>
     <tr><td>Falling</td><td>Take 1d6 bludgeoning damage per 10 ft fallen (maximum 20d6). Land prone unless a feature prevents this.</td></tr>
   </table>
 
-  <div class="sec">Reflex Strikes (Opportunity Attacks)</div>
+  <div class="sec">Opportunity attacks (Opportunity Attacks)</div>
   <div class="rule-block">
-    <div class="rb-text">When a creature within your reach moves out of your reach without Disengaging, you may use your <strong>Reflex</strong> to make one Strike Resonance against them. This uses your one Reflex for the Pulse. The strike occurs the moment the movement begins.<br><br>
-    <strong>Triggers for Reflex Strikes:</strong> Moving out of reach (standard). Some Path features and Kindred traits add additional Reflex Strike triggers — the Warden's Hold the Line adds triggers for anything attacking their Ward; the Rune Knight's Stone Rune can trigger Reflex Strikes on a failed save.<br><br>
+    <div class="rb-text">When a creature within your reach moves out of your reach without Disengaging, you may use your <strong>Reaction</strong> to make one attack against them. This uses your one reaction for the round. The strike occurs the moment the movement begins.<br><br>
+    <strong>Triggers for opportunity attacks:</strong> Moving out of reach (standard). Some class features and Kindred traits add additional opportunity attack triggers — the Warden's Hold the Line adds triggers for anything attacking their Ward; the Rune Knight's Stone Rune can trigger opportunity attacks on a failed save.<br><br>
     <strong>Does not trigger:</strong> Teleportation (Misty Step, Star-Metal Stag attunement); Disengage action; being moved by someone else (thrown, pushed, etc.).</div>
   </div>
 </div></div>
 
 <!-- VITALITY & DYING -->
 <div class="panel" id="panel-vitality"><div class="wrap">
-  <div class="sec">Vitality — Your Life Measure</div>
+  <div class="sec">Hit points — Your Life Measure</div>
   <div class="rule-block">
-    <span class="rb-label">Maximum Vitality</span>
-    <div class="rb-text">At Resonance Depth 1, your maximum Vitality = your Vitality Die maximum + your Endurance modifier. At each new Depth, roll the Vitality Die (or take the average, rounded up) and add your Endurance modifier — this is added to your maximum.<br><br>
-    <strong>Which Vitality Die do you use?</strong> Use the higher of your Kindred's die or your Path's die. The Primal Jarl's d12 overrides the Eldren's d8; the Dunmarim's d10 overrides the Resonance Seeker's d8.<br><br>
-    <strong>Temporary Vitality:</strong> Some effects grant temporary Vitality — a buffer on top of your current total. Temporary Vitality is always lost first. Multiple sources of temporary Vitality don't stack — take the higher amount.</div>
+    <span class="rb-label">Maximum hit points</span>
+    <div class="rb-text">At level 1, your hit point maximum = your Hit Die maximum + your Constitution modifier. At each new level, roll the Hit Die (or take the average, rounded up) and add your Constitution modifier — this is added to your maximum.<br><br>
+    <strong>Which Hit Die do you use?</strong> Use the higher of your Kindred's die or your class's die. The Primal Jarl's d12 overrides the Eldren's d8; the Dunmarim's d10 overrides the Resonance Seeker's d8.<br><br>
+    <strong>Temporary hit points:</strong> Some effects grant temporary hit points — a buffer on top of your current total. Temporary hit points is always lost first. Multiple sources of temporary hit points don't stack — take the higher amount.</div>
   </div>
 
-  <div class="sec">Loom Tests — What Happens at 0 Vitality</div>
+  <div class="sec">Death saving throws — What Happens at 0 hit points</div>
   <div class="rule-block">
-    <span class="rb-label">The Loom Test Sequence</span>
-    <div class="rb-text">When you drop to 0 Vitality, you fall unconscious and begin making Loom Tests at the start of each of your Moments. Roll d20:<br><br>
-    <strong>10 or higher:</strong> Success — record it. Three successes before three failures: you stabilize at 0 Vitality and stop making Loom Tests (you remain unconscious but are no longer dying).<br>
+    <span class="rb-label">The death saving throw Sequence</span>
+    <div class="rb-text">When you drop to 0 hit points, you fall unconscious and begin making death saving throws at the start of each of your turns. Roll d20:<br><br>
+    <strong>10 or higher:</strong> Success — record it. Three successes before three failures: you stabilize at 0 hit points and stop making death saving throws (you remain unconscious but are no longer dying).<br>
     <strong>9 or lower:</strong> Failure — record it. Three failures before three successes: your thread ends. The character is dead.<br>
-    <strong>Natural 20:</strong> Instant success and you regain 1 Vitality, regaining consciousness immediately.<br>
+    <strong>Natural 20:</strong> Instant success and you regain 1 hit point, regaining consciousness immediately.<br>
     <strong>Natural 1:</strong> Counts as two failures.<br><br>
-    <strong>Taking damage at 0 Vitality:</strong> Each instance of damage counts as one Loom Test failure. A critical hit counts as two failures.<br><br>
-    <strong>Massive damage:</strong> If damage from a single hit reduces you from full Vitality to 0 Vitality AND the remaining damage exceeds your maximum Vitality, your thread ends immediately — no Loom Tests.</div>
+    <strong>Taking damage at 0 hit points:</strong> Each instance of damage counts as one death saving throw failure. A critical hit counts as two failures.<br><br>
+    <strong>Massive damage:</strong> If damage from a single hit reduces you from full hit points to 0 hit points AND the remaining damage exceeds your hit point maximum, your thread ends immediately — no death saving throws.</div>
   </div>
 
   <div class="rule-block">
-    <span class="rb-label">Healing at 0 Vitality</span>
-    <div class="rb-text">Any healing effect that restores Vitality to a creature at 0 Vitality brings them back to consciousness with the healed amount of Vitality. All accumulated Loom Test successes and failures are cleared. They can act normally on their next Moment.</div>
+    <span class="rb-label">Healing at 0 hit points</span>
+    <div class="rb-text">Any healing effect that restores hit points to a creature at 0 hit points brings them back to consciousness with the healed amount of hit points. All accumulated death saving throw successes and failures are cleared. They can act normally on their next turn.</div>
   </div>
 
   <div class="rule-block">
     <span class="rb-label">Stabilizing a Downed Creature</span>
-    <div class="rb-text">As an Act, a creature within 5 ft can stabilize a downed character with a Medicine Active Resonance (Threshold 10). A stabilized character stops making Loom Tests but remains unconscious. They regain 1 Vitality after 1d4 hours of rest.<br><br>
-    Some features (the Fated Bond's Shared Threshold, Vitality potions, the Restoration Vanguard's healing) can stabilize without a roll.</div>
+    <div class="rb-text">As an action, a creature within 5 ft can stabilize a downed character with a Medicine check (DC 10). A stabilized character stops making death saving throws but remains unconscious. They regain 1 hit point after 1d4 hours of rest.<br><br>
+    Some features (the Fated Bond's Shared DC, hit points potions, the Restoration Vanguard's healing) can stabilize without a roll.</div>
   </div>
 
-  <div class="sec">Vitality Recovery</div>
+  <div class="sec">Hit points Recovery</div>
   <table class="data-table">
-    <tr><th>Method</th><th>Vitality Restored</th><th>Time Required</th></tr>
-    <tr><td>Healing Draught (standard)</td><td>2d4 + 2</td><td>Instinct to drink</td></tr>
-    <tr><td>Healing Draught (greater)</td><td>4d4 + 4</td><td>Instinct to drink</td></tr>
-    <tr><td>Brief Attunement</td><td>Spend and roll one or more Vitality Dice + Endurance modifier per die</td><td>1 hour minimum</td></tr>
-    <tr><td>Deep Attunement</td><td>All Vitality restored; all Vitality Dice restored</td><td>8 hours minimum</td></tr>
-    <tr><td>Stabilising Presence (Fated Bond)</td><td>+1 Vitality Die during Brief Attunement within 10 ft of bond-mate</td><td>Part of Brief Attunement</td></tr>
+    <tr><th>Method</th><th>Hit points Restored</th><th>Time Required</th></tr>
+    <tr><td>Healing Draught (standard)</td><td>2d4 + 2</td><td>Bonus action to drink</td></tr>
+    <tr><td>Healing Draught (greater)</td><td>4d4 + 4</td><td>Bonus action to drink</td></tr>
+    <tr><td>Short Rest</td><td>Spend and roll one or more Hit Dice + Constitution modifier per die</td><td>1 hour minimum</td></tr>
+    <tr><td>Long Rest</td><td>All hit points restored; all Hit Dice restored</td><td>8 hours minimum</td></tr>
+    <tr><td>Stabilising Presence (Fated Bond)</td><td>+1 Hit Die during a Short Rest within 10 ft of bond-mate</td><td>Part of Short Rest</td></tr>
   </table>
 
-  <div class="note" style="background:rgba(192,64,64,0.05);border:1px solid rgba(192,64,64,0.2)"><strong>Vitality Dice:</strong> You have a number of Vitality Dice equal to your Resonance Depth. You spend them during Brief Attunements. All are restored on Deep Attunement. Track them as a pool — when they run out, Brief Attunements restore no Vitality until you rest fully.</div>
+  <div class="note" style="background:rgba(192,64,64,0.05);border:1px solid rgba(192,64,64,0.2)"><strong>Hit Dice:</strong> You have a number of Hit Dice equal to your level. You spend them during Short Rests. All are restored on a Long Rest. Track them as a pool — when they run out, Short Rests restore no hit points until you rest fully.</div>
 </div></div>
 
 <!-- WEAVING IN COMBAT -->
 <div class="panel" id="panel-working"><div class="wrap">
-  <div class="sec">Weaving Workings in Combat</div>
+  <div class="sec">Spellcasting spells in Combat</div>
   <div class="rule-block">
-    <span class="rb-label">The Working Threshold</span>
-    <div class="rb-text">Every Working has a Working Threshold — the difficulty of expressing it correctly under pressure. For most Weave-capable characters:<br><br>
-    <strong>Working Threshold = 8 + Mastery Bonus + Weaving Attribute modifier</strong><br><br>
-    When an enemy forces a Sustained Resonance check (by dealing damage to a concentrating Weaver), the Weaver makes an Endurance Warding Resonance (Threshold = max(10, half the damage taken)). On failure, the Working ends.</div>
+    <span class="rb-label">The spell save DC</span>
+    <div class="rb-text">Every spell has a spell save DC — the difficulty of expressing it correctly under pressure. For most spellcasting characters:<br><br>
+    <strong>Spell save DC = 8 + Proficiency Bonus + spellcasting ability modifier</strong><br><br>
+    When an enemy forces a Concentration check (by dealing damage to a concentrating spellcaster), the spellcaster makes a Constitution saving throw (DC = max(10, half the damage taken)). On failure, the spell ends.</div>
   </div>
   <div class="rule-block">
-    <span class="rb-label">Aetheric Threads</span>
-    <div class="rb-text">Workings cost Aetheric Threads — lines of starlight drawn from the Aether. Threads are tiered (1st through 9th). You can always expend a higher-tier Thread for a lower-tier Working — the effect doesn't increase unless the Working's description specifically says it scales with Thread tier.<br><br>
-    All Threads restore on Deep Attunement. Some features (the Resonance Seeker's Resonant Recovery, the Comet-Magus's Weave Recovery) restore Threads during Brief Attunement.</div>
+    <span class="rb-label">Spell slots</span>
+    <div class="rb-text">Spells cost spell slots — lines of starlight drawn from the Aether. Spell slots come in nine levels (1st through 9th). You can always expend a higher-level slot for a lower-level spell — the effect doesn't increase unless the spell's description specifically says it scales with slot level.<br><br>
+    All spell slots restore on a Long Rest. Some features (the Resonance Seeker's Resonant Recovery, the Comet-Magus's Weave Recovery) restore spell slots during a Short Rest.</div>
   </div>
   <div class="rule-block">
-    <span class="rb-label">Sustained Resonance Workings</span>
-    <div class="rb-text">Some Workings require Sustained Resonance — an ongoing Aetheric thread that persists as long as the Weaver maintains it. A Weaver can only maintain one Sustained Resonance Working at a time (unless a feature specifically allows otherwise). Maintaining a Sustained Resonance Working requires no action — it is continuous. It ends if the Weaver:<br>
-    • Begins maintaining a different Sustained Resonance Working<br>
+    <span class="rb-label">Concentration spells</span>
+    <div class="rb-text">Some spells require Concentration — an ongoing Aetheric thread that persists as long as the spellcaster maintains it. A spellcaster can only maintain one Concentration spell at a time (unless a feature specifically allows otherwise). Maintaining a Concentration spell requires no action — it is continuous. It ends if the spellcaster:<br>
+    • Begins maintaining a different Concentration spell<br>
     • Falls unconscious<br>
-    • Fails an Endurance Warding Resonance after taking damage<br>
+    • Fails a Constitution saving throw after taking damage<br>
     • Willingly ends it (free action)</div>
   </div>
   <div class="rule-block">
-    <span class="rb-label">Weaving While Threatened</span>
-    <div class="rb-text">Weaving a Working while within reach of a hostile creature does not normally provoke a Reflex Strike unless the Working requires physical movement through the creature's space. The Weaver can Weave freely while threatened. However, if the Weaver moves out of reach while beginning a Working, the movement may provoke a Reflex Strike before the Working completes.</div>
+    <span class="rb-label">Spellcasting While Threatened</span>
+    <div class="rb-text">casting a spell while within reach of a hostile creature does not normally provoke an opportunity attack unless the spell requires physical movement through the creature's space. The spellcaster can cast freely while threatened. However, if the spellcaster moves out of reach while beginning a spell, the movement may provoke an opportunity attack before the spell completes.</div>
   </div>
 </div></div>
 
@@ -293,19 +293,19 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 <div class="panel" id="panel-special"><div class="wrap">
   <div class="sec">Grappling</div>
   <div class="rule-block">
-    <div class="rb-text">To grapple, make a Forcefulness Active Resonance as part of your Strike Act — using one of your Strike Resonances. The target makes a Forcefulness or Swiftness Active Resonance (their choice) to resist. On success: target gains the Grappled condition (speed 0, can't be moved away, Resonant Discord on Strike Resonances against creatures other than you).<br><br>
-    While grappling, you can drag the grappled creature by moving at half speed. You can release at any time as a free action. The grappled creature can break free by using their Act to contest the Forcefulness check again.</div>
+    <div class="rb-text">To grapple, make a Strength check as part of your Attack action — using one of your attack rolls. The target makes a Strength or Dexterity check (their choice) to resist. On success: target gains the Grappled condition (speed 0, can't be moved away, Disadvantage on attack rolls against creatures other than you).<br><br>
+    While grappling, you can drag the grappled creature by moving at half speed. You can release at any time as a free action. The grappled creature can break free by using their action to contest the Strength check again.</div>
   </div>
 
   <div class="sec">Prone</div>
   <div class="rule-block">
-    <div class="rb-text">A prone creature: can only crawl (difficult terrain movement); melee Strike Resonances against them have Resonant Fortune; ranged Strike Resonances against them have Resonant Discord.<br><br>
-    Standing from prone costs half your movement speed for the Moment. If you don't have enough movement remaining, you cannot stand until your next Moment.</div>
+    <div class="rb-text">A prone creature: can only crawl (difficult terrain movement); melee attacks against them have Advantage; ranged attacks against them have Disadvantage.<br><br>
+    Standing from prone costs half your movement speed for the turn. If you don't have enough movement remaining, you cannot stand until your next turn.</div>
   </div>
 
   <div class="sec">Cover</div>
   <table class="data-table">
-    <tr><th>Cover Type</th><th>Guard Rating Bonus</th><th>Warding Resonance Bonus</th></tr>
+    <tr><th>Cover Type</th><th>Armor Class Bonus</th><th>Saving throw Bonus</th></tr>
     <tr><td>Half Cover (waist-high wall, furniture)</td><td>+2</td><td>+2</td></tr>
     <tr><td>Three-Quarter Cover (pillars, arrow slits)</td><td>+5</td><td>+5</td></tr>
     <tr><td>Full Cover (complete obstruction)</td><td>Cannot be targeted directly</td><td>—</td></tr>
@@ -314,22 +314,22 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
   <div class="sec">Darkness and Sight</div>
   <div class="rule-block">
     <div class="rb-text"><strong>Bright Light:</strong> Normal conditions. No bonuses or penalties from sight.<br>
-    <strong>Dim Light / Lightly Obscured:</strong> Resonant Discord on Perception Active Resonances relying on sight.<br>
-    <strong>Darkness / Heavily Obscured:</strong> Effectively blind — Resonant Discord on Strike Resonances; attackers have Resonant Fortune against you; you cannot see anything that doesn't have blindsight or a similar sense.<br><br>
-    <strong>Darkvision:</strong> See in darkness as if it were dim light (no Resonant Discord on Perception, but cannot discern color). Does not help in magical darkness.<br>
+    <strong>Dim Light / Lightly Obscured:</strong> Disadvantage on Perception checks relying on sight.<br>
+    <strong>Darkness / Heavily Obscured:</strong> Effectively blind — Disadvantage on attack rolls; attackers have Advantage against you; you cannot see anything that doesn't have blindsight or a similar sense.<br><br>
+    <strong>Darkvision:</strong> See in darkness as if it were dim light (no Disadvantage on Perception, but cannot discern color). Does not help in magical darkness.<br>
     <strong>Blindsight:</strong> Perceive surroundings without relying on sight within the specified range. Not affected by darkness or invisibility.<br>
     <strong>Tremorsense:</strong> Detect and locate anything in contact with the ground within range. Not useful against flying targets.</div>
   </div>
 
   <div class="sec">Flanking</div>
   <div class="rule-block">
-    <div class="rb-text">When two allied creatures are on directly opposite sides of an enemy (both within melee reach), both have Resonant Fortune on Strike Resonances against that enemy. <strong>Flanking is optional</strong> — the Game Master may disable it for faster play. When disabled, Pack Tactics abilities (which provide Resonant Fortune through positioning) remain active as written.</div>
+    <div class="rb-text">When two allied creatures are on directly opposite sides of an enemy (both within melee reach), both have Advantage on attack rolls against that enemy. <strong>Flanking is optional</strong> — the Game Master may disable it for faster play. When disabled, Pack Tactics abilities (which provide Advantage through positioning) remain active as written.</div>
   </div>
 
   <div class="sec">Mounted Combat</div>
   <div class="rule-block">
-    <div class="rb-text">A mounted combatant uses the mount's speed and may control the mount's movement as part of their own Moment (without spending their own movement) if the mount is trained or willing. Falling from a mount when reduced to 0 Vitality lands the rider prone within 5 ft of the mount's position.<br><br>
-    Centaur-Kin mounts are an exception — a Centaur-Kin who accepts a rider uses their own movement normally, and the rider may act independently on their own Moment.</div>
+    <div class="rb-text">A mounted combatant uses the mount's speed and may control the mount's movement as part of their own turn (without spending their own movement) if the mount is trained or willing. Falling from a mount when reduced to 0 hit points lands the rider prone within 5 ft of the mount's position.<br><br>
+    Centaur-Kin mounts are an exception — a Centaur-Kin who accepts a rider uses their own movement normally, and the rider may act independently on their own turn.</div>
   </div>
 </div></div>
 
