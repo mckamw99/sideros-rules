@@ -210,12 +210,12 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </button>
   <button class="step-btn" onclick="show(3,this)">
     <div class="step-num" style="color:var(--step3)">III</div>
-    <div class="step-label">Path</div>
+    <div class="step-label">Class</div>
     <div class="step-dot" style="background:var(--step3)"></div>
   </button>
   <button class="step-btn" onclick="show(4,this)">
     <div class="step-num" style="color:var(--step4)">IV</div>
-    <div class="step-label">Attributes</div>
+    <div class="step-label">Abilities</div>
     <div class="step-dot" style="background:var(--step4)"></div>
   </button>
   <button class="step-btn" onclick="show(5,this)">
@@ -225,12 +225,12 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </button>
   <button class="step-btn" onclick="show(6,this)">
     <div class="step-num" style="color:var(--step6)">VI</div>
-    <div class="step-label">Origin</div>
+    <div class="step-label">Background</div>
     <div class="step-dot" style="background:var(--step6)"></div>
   </button>
   <button class="step-btn" onclick="show(7,this)">
     <div class="step-num" style="color:var(--step7)">VII</div>
-    <div class="step-label">Depth 1</div>
+    <div class="step-label">Level 1</div>
     <div class="step-dot" style="background:var(--step7)"></div>
   </button>
   <button class="step-btn" onclick="show(8,this)">
@@ -240,7 +240,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </button>
   <button class="step-btn" onclick="show(9,this)">
     <div class="step-num" style="color:var(--step9)">IX</div>
-    <div class="step-label">The Thread</div>
+    <div class="step-label">The spell slot</div>
     <div class="step-dot" style="background:var(--step9)"></div>
   </button>
 </div>
@@ -256,7 +256,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-tag">Before You Begin</span>
     </div>
     <h2 class="step-title" style="color:var(--step1)">The Concept</h2>
-    <p class="step-desc">Who were you before the Path found you? What does the world look like from where you stand?</p>
+    <p class="step-desc">Who were you before the class found you? What does the world look like from where you stand?</p>
   </div>
 
   <p class="lore">In Sideros, a character is not built — they are <strong>discovered</strong>. The mechanical decisions you make in the following steps will be more meaningful if you begin with a sense of who this person is before those mechanics are applied. You don't need a complete story. You need a seed.</p>
@@ -266,12 +266,12 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="sec">Three Questions</div>
   <div class="decision-grid">
     <div class="dcard open" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name" style="color:var(--step1)">What do you want?</div><span class="dcard-tag">Drives the Path</span></div>
-      <div class="dcard-body">Not a goal — a <em>want</em>. Safety. Recognition. Understanding. Justice for a specific wrong. The restoration of something lost. To be left alone. To never be left alone again. This want will determine which Path the character has been called to, and which Calling within that Path resonates most strongly. <strong>A character without a want is a character without direction.</strong> The want doesn't have to be noble. It has to be real.</div>
+      <div class="dcard-head"><div class="dcard-name" style="color:var(--step1)">What do you want?</div><span class="dcard-tag">Drives the class</span></div>
+      <div class="dcard-body">Not a goal — a <em>want</em>. Safety. Recognition. Understanding. Justice for a specific wrong. The restoration of something lost. To be left alone. To never be left alone again. This want will determine which class the character has been called to, and which Calling within that class resonates most strongly. <strong>A character without a want is a character without direction.</strong> The want doesn't have to be noble. It has to be real.</div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name" style="color:var(--step1)">What have you lost?</div><span class="dcard-tag">Drives the Origin</span></div>
-      <div class="dcard-body">Every compelling character in Sideros is defined partly by absence. A home. A person. A belief about how the world worked. A version of themselves. Loss is not backstory padding — it is the <em>pressure</em> that shapes what you've become. What your character has lost will inform their Origin, their bonds, and the flavor entries that make them feel like a person rather than a stat block.</div>
+      <div class="dcard-head"><div class="dcard-name" style="color:var(--step1)">What have you lost?</div><span class="dcard-tag">Drives the background</span></div>
+      <div class="dcard-body">Every compelling character in Sideros is defined partly by absence. A home. A person. A belief about how the world worked. A version of themselves. Loss is not backstory padding — it is the <em>pressure</em> that shapes what you've become. What your character has lost will inform their background, their bonds, and the flavor entries that make them feel like a person rather than a stat block.</div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
       <div class="dcard-head"><div class="dcard-name" style="color:var(--step1)">What does the Loom want with you?</div><span class="dcard-tag">Drives the Fate Number</span></div>
@@ -313,12 +313,12 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <div class="info-text">A set of passive and active abilities unique to your lineage. These are always active — they cannot be suppressed except by specific effects described in each trait.</div>
     </div>
     <div class="info">
-      <div class="info-label">Attribute Increases</div>
-      <div class="info-text">Each Kindred increases two Resonance Attributes. These are applied <em>after</em> you generate your base scores in Step IV.</div>
+      <div class="info-label">Ability Increases</div>
+      <div class="info-text">Each Kindred increases two abilities. These are applied <em>after</em> you generate your base scores in Step IV.</div>
     </div>
     <div class="info">
-      <div class="info-label">Vitality Die</div>
-      <div class="info-text">Your Kindred sets your base Vitality Die — but your Path may override it if the Path's die is larger. Always use the higher of the two.</div>
+      <div class="info-label">Hit Die</div>
+      <div class="info-text">Your Kindred sets your base Hit Die — but your class may override it if the class's die is larger. Always use the higher of the two.</div>
     </div>
     <div class="info">
       <div class="info-label">Kindred-Zodiac Resonance</div>
@@ -329,26 +329,26 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="sec">The Twenty Kindreds — Summary</div>
 
   <div class="decision-grid">
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/human.png" alt="Human" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Human · The Unwritten</div><span class="dcard-tag">d8 · +1 two Attributes · Player's choice</span></div><div class="dcard-body">No inherited cosmic gifts — which means no inherited limits. Extra Attunement at Depth 1, extra Disciplines throughout, and the unique ability to swap a Mastered Discipline during Brief Attunement. <em>Best for: players who want maximum flexibility.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/eldren.png" alt="Eldren" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Eldren · The Long Memory</div><span class="dcard-tag">d8 · +2 Attunement +1 Acuity</span></div><div class="dcard-body">Survivors of the Kallos civilization. Born with a Siddha Ambient Working, Attunement Sense (passive Aetheric detection), and once-per-rest access to ancestral memory. Resonant Fortune on ancient history; Resonant Discord on anything newer than 100 years. <em>Best for: deep lore engagement, Omega-aspected scholar.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/dunmarim.png" alt="Dunmarim" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Dunmarim · The Ore-Kin</div><span class="dcard-tag">d10 · +2 Endurance +1 Forcefulness</span></div><div class="dcard-body">Cannot weave Workings — ever. d10 Vitality, natural magic resistance (Working Thresholds −2 against them), Master's Hand crafting, passive ore detection. The only Kindred immune to the Aether's chaos. <em>Best for: the immovable wall who isn't interested in magic.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/wolf-shifter.png" alt="Wolf-Shifter" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Wolf-Shifter · The Two-Skinned</div><span class="dcard-tag">d10 · +2 Forcefulness +1 Attunement</span></div><div class="dcard-body">The Omote-Ura Gauge — managing tension between human discipline and wolf instinct. Three forms (human/hybrid/wolf) switchable as an Instinct. Pack Resonance, Shōgun-Kami bond, primal senses. Most mechanically demanding Kindred. <em>Best for: resource tension and moment-to-moment roleplay.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/gear-forged.png" alt="Gear-Forged" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Gear-Forged · The Heart-Born</div><span class="dcard-tag">d10 · +2 Endurance +1 Acuity</span></div><div class="dcard-body">A constructed being powered by a Resonant Geode heart pre-calibrated to a zodiac sign — born knowing their sign, receive Zodiac Attunement at Depth 1. Frame Modifications as they level. Dormancy (not death) at 0 Vitality. <em>Best for: Jade Empire storyline, questions about personhood.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/ashe-touched.png" alt="Ashé-Touched" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Ashé-Touched · The Orisha-Marked</div><span class="dcard-tag">d8 · +2 Resonance +1 Attunement</span></div><div class="dcard-body">Divine biology — a patron Orisha's energy flows through them visibly. Orisha Domain abilities, Community Root restore, and Living Ashé (2d8 psychic damage entering anti-magic fields). <em>Best for: players who want power that is inherently political.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/serpent-kin.png" alt="Serpent-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Serpent-Kin · The Coil-Walkers</div><span class="dcard-tag">d8 · +2 Attunement +1 Swiftness</span></div><div class="dcard-body">Ancient civilization, prophetic biology. Natural armor with scale-shedding Reflex, automatic prophetic fragments each rest, amphibious, and The Long Game immunity to being rushed. <em>Best for: the long-game character with patience that unnerves others.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/avian.png" alt="Avian" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Avian · The Sky-Kin</div><span class="dcard-tag">d8 · +2 Resonance +1 Swiftness · Fly 30 ft</span></div><div class="dcard-body">Wings, extraordinary vision, Asha-touched truth sense — always know when being lied to. Judicial Authority (compel one truthful answer per rest), Raptor's Eye, Chinvat Oath-Binding. <em>Best for: social and aerial superiority.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/fae-blooded.png" alt="Fae-Blooded" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Fae-Blooded · The Twilight Kindred</div><span class="dcard-tag">d6 · +2 Attunement +1 Resonance · 35 ft</span></div><div class="dcard-body">Lowest Vitality Die — partially exists in the Otherworld at all times. Twilight Step, Noctilith Resonance, Seasonal Attunement, Fae Bargain (once per session: get almost anything for a personal cost). Vulnerable to unworked iron. <em>Best for: high-risk/high-reward, Otherworld mechanics.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/waka-kin.png" alt="Waka-kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Waka-kin · The Wayfinders</div><span class="dcard-tag">d8 · +2 Attunement +1 Swiftness · Swim 40 ft</span></div><div class="dcard-body">Ara Waka navigation system — always know where they are and where everything is going. Two navigation abilities at creation, ocean-adapted body, Pre-Fall Star Charts, Waka Community (Help gives Resonant Fortune to both parties). <em>Best for: the party's compass.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/te-kapo.png" alt="Te Kapo" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Te Kapo · The Void-Readers</div><span class="dcard-tag">d8 · +2 Attunement +1 Acuity · Blindsight 30 ft</span></div><div class="dcard-body">Dark-zodiac perception and Kore-kore void sense — passive detection of hidden doors, invisible creatures, and the Hollow Serpent's movements. Light Sensitive (Resonant Discord in bright light). <em>Best for: the party's eyes in the dark and the Obsidian Deep storyline.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/lizard-folk.png" alt="Lizard-Folk" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Lizard-Folk · The Patient Hunters</div><span class="dcard-tag">d10 · +2 Forcefulness +1 Endurance · Regeneration</span></div><div class="dcard-body">Swamp predators — Bog Predator stealth, Environmental Reading (passive awareness of all creatures within 300 ft), and Regeneration (1 Vitality per Pulse below half; stops with fire). <em>Best for: the wilderness specialist, near-unkillable in prolonged encounters.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/kuri.png" alt="Kuri" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Kuri · The Overlooked</div><span class="dcard-tag">d6 · +2 Swiftness +1 Acuity · Small · 25 ft</span></div><div class="dcard-body">Social invisibility in urban environments, Infrastructure Knowledge (know the structural weaknesses of any city), Improvisation Mastery, Toxin Resistance. They survive by never being hit. <em>Best for: urban infiltration specialist.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Centaur-Kin · The Steppe-Born</div><span class="dcard-tag">d10 · +2 Forcefulness +1 Attunement · Large · 50 ft</span></div><div class="dcard-body">Fastest Kindred at 50 ft. Charge (+2d6 damage, target prone), Stellar Cartography, Running Dialogue (Resonant Fortune after full-speed move), Natural Archer (ranged strike as Instinct). Cannot enter standard dungeons. <em>Best for: open-terrain dominance.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/beast-descended.png" alt="Beast-Descended" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Beast-Descended · The Marked Lineage</div><span class="dcard-tag">d10 · +2 Attunement +1 by Beast lineage</span></div><div class="dcard-body">Bloodline connection to one of the twelve Legendary Beasts. Twelve lineages (one per zodiac sign), each with a Lineage Breath and unique passive Beast ability. Beast Resonance Pool builds near sacred Beast sites. Fate Number always falls within your Beast's zodiac range. <em>Best for: mythic lineage with ability and complication.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/geode-kin.png" alt="Geode-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Geode-Kin · The Constructed Flesh</div><span class="dcard-tag">d10 · +2 Endurance +1 Acuity</span></div><div class="dcard-body">Fully organic but biologically resonant with Geode frequency — a classified Jade Empire engineering program several generations old. Geode Resonance (Geode-powered items work 1 tier higher), Construct Empathy, Enhanced Frame (+50% Frame Vitality pool). The Jade Empire considers you classified. <em>Best for: organic-but-construct-adjacent, Gear-Forged cold war access.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/beast-kin.png" alt="Beast-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Beast-Kin · The Zodiac Morphology</div><span class="dcard-tag">d8 · +2 by morphology · Sign-Locked</span></div><div class="dcard-body">One of twelve zodiac animal morphologies — partially animal, fully humanoid. Ram-Kin, Bull-Kin, Twin-Kin, Crab-Kin, Lion-Kin, Bee-Kin, Bird-Kin, Scorpion-Kin, Stag-Kin, Goat-Kin, Water-Bearer-Kin, Fish-Kin. Zodiac sign always matches morphology. Legendary Beasts of your sign treat you as familiar. <em>Best for: distinct physical zodiac presence from Depth 1.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/orc-kin.png" alt="Orc-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Orc-Kin · The Dispersed People</div><span class="dcard-tag">d10 · +2 Forcefulness +1 Endurance</span></div><div class="dcard-body">A stateless, dispersed people with no homeland. Relentless Endurance (once per rest, drop to 1 Vitality instead of 0), Menacing Presence (Resonant Fortune on Intimidation after being seen in combat), Pack Tactics (Resonant Fortune on strikes against targets adjacent to an ally). <em>Best for: physically resilient frontline with no institutional allegiances.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/giant-kin.png" alt="Giant-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Giant-Kin · The Old Blood</div><span class="dcard-tag">d12 · +2 Forcefulness +1 Endurance · Large-adjacent</span></div><div class="dcard-body">The highest Vitality Die of any Kindred. Frost giant lineage, Boreal Expanse. Giant's Resilience (cold resistance; Resonant Fortune on extreme environment Warding Resonances), Stone Throw (d10 bludgeoning, 30/60 ft), Jarl's Authority (Resonant Fortune on Intimidation where size matters). <em>Best for: the largest and most resilient character.</em></div></div>
-  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/elemental-kin.png" alt="Elemental-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Elemental-Kin · The Aspected Body</div><span class="dcard-tag">d8 · +2 Attunement +1 by aspect</span></div><div class="dcard-body">Four elemental aspects (Fire, Earth, Air, Water) tied to the four Duchies. Elemental Resistance, Elemental Expression (minor Working once per rest, no Aetheric Thread required), Duchy Attunement (Resonant Fortune on Persuasion and Insight with your Duchy's NPCs). Zodiac sign always falls within your element's Duchy. <em>Best for: elemental identity tied to the Duchy political structure.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/human.png" alt="Human" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Human · The Unwritten</div><span class="dcard-tag">d8 · +1 two abilities · Player's choice</span></div><div class="dcard-body">No inherited cosmic gifts — which means no inherited limits. Extra Attunement at level 1, extra skills throughout, and the unique ability to swap a proficient skill during a Short Rest. <em>Best for: players who want maximum flexibility.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/eldren.png" alt="Eldren" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Eldren · The Long Memory</div><span class="dcard-tag">d8 · +2 Wisdom +1 Intelligence</span></div><div class="dcard-body">Survivors of the Kallos civilization. Born with a Siddha cantrip, Attunement Sense (passive Aetheric detection), and once-per-rest access to ancestral memory. Advantage on ancient history; Disadvantage on anything newer than 100 years. <em>Best for: deep lore engagement, Omega-aspected scholar.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/dunmarim.png" alt="Dunmarim" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Dunmarim · The Ore-Kin</div><span class="dcard-tag">d10 · +2 Constitution +1 Strength</span></div><div class="dcard-body">Cannot cast spells — ever. d10 hit points, natural magic resistance (spell save DCs −2 against them), Master's Hand crafting, passive ore detection. The only Kindred immune to the Aether's chaos. <em>Best for: the immovable wall who isn't interested in magic.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/wolf-shifter.png" alt="Wolf-Shifter" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Wolf-Shifter · The Two-Skinned</div><span class="dcard-tag">d10 · +2 Strength +1 Wisdom</span></div><div class="dcard-body">The Omote-Ura Gauge — managing tension between human discipline and wolf instinct. Three forms (human/hybrid/wolf) switchable as a bonus action. Pack Resonance, Shōgun-Kami bond, primal senses. Most mechanically demanding Kindred. <em>Best for: resource tension and moment-to-moment roleplay.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/gear-forged.png" alt="Gear-Forged" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Gear-Forged · The Heart-Born</div><span class="dcard-tag">d10 · +2 Constitution +1 Intelligence</span></div><div class="dcard-body">A constructed being powered by a Resonant Geode heart pre-calibrated to a zodiac sign — born knowing their sign, receive Zodiac Attunement at level 1. Frame Modifications as they level. Dormancy (not death) at 0 hit points. <em>Best for: Jade Empire storyline, questions about personhood.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/ashe-touched.png" alt="Ashé-Touched" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Ashé-Touched · The Orisha-Marked</div><span class="dcard-tag">d8 · +2 Charisma +1 Wisdom</span></div><div class="dcard-body">Divine biology — a patron Orisha's energy flows through them visibly. Orisha Domain abilities, Community Root restore, and Living Ashé (2d8 psychic damage entering anti-magic fields). <em>Best for: players who want power that is inherently political.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/serpent-kin.png" alt="Serpent-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Serpent-Kin · The Coil-Walkers</div><span class="dcard-tag">d8 · +2 Wisdom +1 Dexterity</span></div><div class="dcard-body">Ancient civilization, prophetic biology. Natural armor with scale-shedding reaction, automatic prophetic fragments each rest, amphibious, and The Long Game immunity to being rushed. <em>Best for: the long-game character with patience that unnerves others.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/avian.png" alt="Avian" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Avian · The Sky-Kin</div><span class="dcard-tag">d8 · +2 Charisma +1 Dexterity · Fly 30 ft</span></div><div class="dcard-body">Wings, extraordinary vision, Asha-touched truth sense — always know when being lied to. Judicial Authority (compel one truthful answer per rest), Raptor's Eye, Chinvat Oath-Binding. <em>Best for: social and aerial superiority.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/fae-blooded.png" alt="Fae-Blooded" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Fae-Blooded · The Twilight Kindred</div><span class="dcard-tag">d6 · +2 Wisdom +1 Charisma · 35 ft</span></div><div class="dcard-body">Lowest Hit Die — partially exists in the Otherworld at all times. Twilight Step, Noctilith Resonance, Seasonal Attunement, Fae Bargain (once per session: get almost anything for a personal cost). Vulnerable to unworked iron. <em>Best for: high-risk/high-reward, Otherworld mechanics.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/waka-kin.png" alt="Waka-kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Waka-kin · The Wayfinders</div><span class="dcard-tag">d8 · +2 Wisdom +1 Dexterity · Swim 40 ft</span></div><div class="dcard-body">Ara Waka navigation system — always know where they are and where everything is going. Two navigation abilities at creation, ocean-adapted body, Pre-Fall Star Charts, Waka Community (Help gives Advantage to both parties). <em>Best for: the party's compass.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/te-kapo.png" alt="Te Kapo" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Te Kapo · The Void-Readers</div><span class="dcard-tag">d8 · +2 Wisdom +1 Intelligence · Blindsight 30 ft</span></div><div class="dcard-body">Dark-zodiac perception and Kore-kore void sense — passive detection of hidden doors, invisible creatures, and the Hollow Serpent's movements. Light Sensitive (Disadvantage in bright light). <em>Best for: the party's eyes in the dark and the Obsidian Deep storyline.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/lizard-folk.png" alt="Lizard-Folk" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Lizard-Folk · The Patient Hunters</div><span class="dcard-tag">d10 · +2 Strength +1 Constitution · Regeneration</span></div><div class="dcard-body">Swamp predators — Bog Predator stealth, Environmental Reading (passive awareness of all creatures within 300 ft), and Regeneration (1 hit point per round below half; stops with fire). <em>Best for: the wilderness specialist, near-unkillable in prolonged encounters.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/kuri.png" alt="Kuri" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Kuri · The Overlooked</div><span class="dcard-tag">d6 · +2 Dexterity +1 Intelligence · Small · 25 ft</span></div><div class="dcard-body">Social invisibility in urban environments, Infrastructure Knowledge (know the structural weaknesses of any city), Improvisation Mastery, Toxin Resistance. They survive by never being hit. <em>Best for: urban infiltration specialist.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Centaur-Kin · The Steppe-Born</div><span class="dcard-tag">d10 · +2 Strength +1 Wisdom · Large · 50 ft</span></div><div class="dcard-body">Fastest Kindred at 50 ft. Charge (+2d6 damage, target prone), Stellar Cartography, Running Dialogue (Advantage after full-speed move), Natural Archer (ranged strike as a bonus action). Cannot enter standard dungeons. <em>Best for: open-terrain dominance.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/beast-descended.png" alt="Beast-Descended" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Beast-Descended · The Marked Lineage</div><span class="dcard-tag">d10 · +2 Wisdom +1 by Beast lineage</span></div><div class="dcard-body">Bloodline connection to one of the twelve Legendary Beasts. Twelve lineages (one per zodiac sign), each with a Lineage Breath and unique passive Beast ability. Beast Resonance Pool builds near sacred Beast sites. Fate Number always falls within your Beast's zodiac range. <em>Best for: mythic lineage with ability and complication.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/geode-kin.png" alt="Geode-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Geode-Kin · The Constructed Flesh</div><span class="dcard-tag">d10 · +2 Constitution +1 Intelligence</span></div><div class="dcard-body">Fully organic but biologically resonant with Geode frequency — a classified Jade Empire engineering program several generations old. Geode Resonance (Geode-powered items work 1 tier higher), Construct Empathy, Enhanced Frame (+50% Frame hit point pool). The Jade Empire considers you classified. <em>Best for: organic-but-construct-adjacent, Gear-Forged cold war access.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/beast-kin.png" alt="Beast-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Beast-Kin · The Zodiac Morphology</div><span class="dcard-tag">d8 · +2 by morphology · Sign-Locked</span></div><div class="dcard-body">One of twelve zodiac animal morphologies — partially animal, fully humanoid. Ram-Kin, Bull-Kin, Twin-Kin, Crab-Kin, Lion-Kin, Bee-Kin, Bird-Kin, Scorpion-Kin, Stag-Kin, Goat-Kin, Water-Bearer-Kin, Fish-Kin. Zodiac sign always matches morphology. Legendary Beasts of your sign treat you as familiar. <em>Best for: distinct physical zodiac presence from level 1.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/orc-kin.png" alt="Orc-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Orc-Kin · The Dispersed People</div><span class="dcard-tag">d10 · +2 Strength +1 Constitution</span></div><div class="dcard-body">A stateless, dispersed people with no homeland. Relentless Endurance (once per rest, drop to 1 hit point instead of 0), Menacing Presence (Advantage on Intimidation after being seen in combat), Pack Tactics (Advantage on strikes against targets adjacent to an ally). <em>Best for: physically resilient frontline with no institutional allegiances.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/giant-kin.png" alt="Giant-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Giant-Kin · The Old Blood</div><span class="dcard-tag">d12 · +2 Strength +1 Constitution · Large-adjacent</span></div><div class="dcard-body">The highest Hit Die of any Kindred. Frost giant lineage, Boreal Expanse. Giant's Resilience (cold resistance; Advantage on extreme environment saving throws), Stone Throw (d10 bludgeoning, 30/60 ft), Jarl's Authority (Advantage on Intimidation where size matters). <em>Best for: the largest and most resilient character.</em></div></div>
+  <div class="dcard" onclick="this.classList.toggle('open')"><img class="kindred-portrait" src="images/elemental-kin.png" alt="Elemental-Kin" loading="lazy"><div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Elemental-Kin · The Aspected Body</div><span class="dcard-tag">d8 · +2 Wisdom +1 by aspect</span></div><div class="dcard-body">Four elemental aspects (Fire, Earth, Air, Water) tied to the four Duchies. Elemental Resistance, Elemental Expression (minor spell once per rest, no spell slot required), Duchy Attunement (Advantage on Persuasion and Insight with your Duchy's NPCs). Zodiac sign always falls within your element's Duchy. <em>Best for: elemental identity tied to the Duchy political structure.</em></div></div>
   </div>
 
   <div class="mbox" style="margin-top:.5rem"><div class="mbox-text"><strong>Kindred-Zodiac Resonance:</strong> All twenty Kindreds produce a unique bonus ability combined with a specific zodiac sign (240 combinations). This is improvised by the Game Master at character creation based on the Kindred's Aetheric nature and the sign's cosmic domain. There is no master table — the combination is a Session Zero conversation.</div></div>
@@ -356,7 +356,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(2,document.querySelectorAll('.step-btn')[1])">← Step II</button>
     <div class="nav-spacer"></div>
-    <button class="nav-btn-action nav-next" onclick="show(3,document.querySelectorAll('.step-btn')[2])">Path — Step III →</button>
+    <button class="nav-btn-action nav-next" onclick="show(3,document.querySelectorAll('.step-btn')[2])">Class — Step III →</button>
   </div>
 </div>
 </div>
@@ -371,47 +371,47 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-num" style="color:var(--step3);border-color:rgba(96,160,96,0.3);background:rgba(96,160,96,0.06)">Step III</span>
       <span class="step-badge-tag">The Cosmic Road</span>
     </div>
-    <h2 class="step-title" style="color:var(--step3)">Choose Your Path</h2>
-    <p class="step-desc">The cosmic road the Aether has called you toward. Not a job — a fundamental orientation of the soul. Your answer to "what do you want?" in Step I should point toward your Path.</p>
+    <h2 class="step-title" style="color:var(--step3)">Choose Your class</h2>
+    <p class="step-desc">The cosmic road the Aether has called you toward. Not a job — a fundamental orientation of the soul. Your answer to "what do you want?" in Step I should point toward your class.</p>
   </div>
 
   <div class="two-col" style="margin-bottom:1rem">
-    <div class="info"><div class="info-label">Path Features</div><div class="info-text">Abilities that unlock as your Resonance Depth increases. At Depth 1, you receive your first features — enough to play. More unlock at each Depth.</div></div>
-    <div class="info"><div class="info-label">Core Resource</div><div class="info-text">Every Path has a primary resource powering its most distinctive abilities — Aetheric Threads, Tapas Points, Wrath State uses, Lead-Scale Gauge, and others.</div></div>
-    <div class="info"><div class="info-label">Vitality Die</div><div class="info-text">Your Path sets a Vitality Die. Use the higher of your Kindred's die and your Path's die when calculating Vitality.</div></div>
-    <div class="info"><div class="info-label">Calling (at Depth 3)</div><div class="info-text">Your Path's specific direction — the particular expression of your cosmic calling. Not chosen until Depth 3, but knowing your options at Depth 1 helps you play toward it.</div></div>
+    <div class="info"><div class="info-label">Class Features</div><div class="info-text">Abilities that unlock as your level increases. At level 1, you receive your first features — enough to play. More unlock at each level.</div></div>
+    <div class="info"><div class="info-label">Core Resource</div><div class="info-text">Every class has a primary resource powering its most distinctive abilities — spell slots, Tapas Points, Wrath State uses, Lead-Scale Gauge, and others.</div></div>
+    <div class="info"><div class="info-label">Hit Die</div><div class="info-text">Your class sets a Hit Die. Use the higher of your Kindred's die and your class's die when calculating hit points.</div></div>
+    <div class="info"><div class="info-label">Calling (at level 3)</div><div class="info-text">Your class's specific direction — the particular expression of your cosmic calling. Not chosen until level 3, but knowing your options at level 1 helps you play toward it.</div></div>
   </div>
 
-  <div class="sec">The Eighteen Paths — Summary</div>
+  <div class="sec">The Eighteen classes — Summary</div>
 
   <div class="decision-grid">
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Stellar Cartographer · Fate-Mapper</div><span class="dcard-tag">d8 · Fate-Knots · Omega</span></div>
-    <div class="dcard-body">Store natural 20s and 1s as Fate-Knots; redistribute them to any creature within 60 ft. Read Fate Numbers as an Instinct. Map Fated Bonds. <strong>Callings:</strong> Loom's Hand (fate-agent), The Unwritten (fate-eraser, includes Number Masking), Star-Reader (celestial-scholar). <em>Best for: players who want to engage with the Fated Bond system as a core mechanic and enjoy probabilistic manipulation.</em></div>
+    <div class="dcard-body">Store natural 20s and 1s as Fate-Knots; redistribute them to any creature within 60 ft. Read Fate Numbers as a bonus action. Map Fated Bonds. <strong>Callings:</strong> Loom's Hand (fate-agent), The Unwritten (fate-eraser, includes Number Masking), Star-Reader (celestial-scholar). <em>Best for: players who want to engage with the Fated Bond system as a core mechanic and enjoy probabilistic manipulation.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Ashé-Medium · The Vessel</div><span class="dcard-tag">d8 · Ashé Vessel 0–10 · Omega</span></div>
-    <div class="dcard-body">Invite Orisha presence rather than weaving Workings. Fill the Ashé Vessel through communal acts; spend it on Invocations and Full Possession (Game Master-controlled for 3 rounds). Power cannot be suppressed by Aether-Dampening Ore. <strong>Callings:</strong> Community Healer, War-Medium, Ancestor-Speaker. <em>Best for: players who want to engage with the Ashélands storyline and enjoy a Path where the power source is relational.</em></div>
+    <div class="dcard-body">Invite Orisha presence rather than casting spells. Fill the Ashé Vessel through communal acts; spend it on Invocations and Full Possession (Game Master-controlled for 3 rounds). Power cannot be suppressed by Aether-Dampening Ore. <strong>Callings:</strong> Community Healer, War-Medium, Ancestor-Speaker. <em>Best for: players who want to engage with the Ashélands storyline and enjoy a class where the power source is relational.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Coil-Stalker · The Controlled Corruption</div><span class="dcard-tag">d10 · Lead-Scale Gauge 0–20 · Beta</span></div>
-    <div class="dcard-body">Carry Void-energy as a weapon — the gauge fills with power and approaches dissolution simultaneously. Five corruption stages (Cold/Tempered/Burning/Searing/Void-Husk threshold) each granting escalating combat bonuses and escalating risks. Siderium Quartz reduces the gauge. <strong>Callings:</strong> Infiltrator, Purgator, Scion-Hunter. <em>Best for: players who enjoy high-risk resource management and want the most morally complex Path in the game.</em></div>
+    <div class="dcard-body">Carry Void-energy as a weapon — the gauge fills with power and approaches dissolution simultaneously. Five corruption stages (Cold/Tempered/Burning/Searing/Void-Husk threshold) each granting escalating combat bonuses and escalating risks. Siderium Quartz reduces the gauge. <strong>Callings:</strong> Infiltrator, Purgator, Scion-Hunter. <em>Best for: players who enjoy high-risk resource management and want the most morally complex class in the game.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Geode-Pilot · The Frame-Bonded</div><span class="dcard-tag">d8 + Frame Pool · Frame Modes · Beta</span></div>
-    <div class="dcard-body">Bond with a Resonant Geode-powered mechanical Frame — a second body with its own Vitality pool. Three modes (Sentinel/Scout/Resonance), Frame Modifications at every even Depth, Overclock (once per rest), and Resonant Cascade (devastating area discharge). <strong>Callings:</strong> Sentinel, Engineer, Scout. <em>Best for: players who want a mech-pilot fantasy and enjoy managing a complex secondary system.</em></div>
+    <div class="dcard-body">Bond with a Resonant Geode-powered mechanical Frame — a second body with its own hit point pool. Three modes (Sentinel/Scout/Resonance), Frame Modifications at every even level, Overclock (once per rest), and Resonant Cascade (devastating area discharge). <strong>Callings:</strong> Sentinel, Engineer, Scout. <em>Best for: players who want a mech-pilot fantasy and enjoy managing a complex secondary system.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Primal Jarl · The Threshold-Walker</div><span class="dcard-tag">d12 · Wrath State · Alpha</span></div>
-    <div class="dcard-body">Highest Vitality Die. Wrath State — release the filter between will and full Aetheric force. Resonant Fortune on Forcefulness, damage resistance, no Weaving abilities while Wrathing. <strong>Callings:</strong> Berserker (Norse), Steppe Sovereign (Centaur), Beast-Soul (Arcadian). <em>Best for: players who want to be the front-line physical force and enjoy a Path with a clear power fantasy.</em></div>
+    <div class="dcard-body">Highest Hit Die. Wrath State — release the filter between will and full Aetheric force. Advantage on Strength, damage resistance, no spellcasting abilities while Wrathing. <strong>Callings:</strong> Berserker (Norse), Steppe Sovereign (Centaur), Beast-Soul (Arcadian). <em>Best for: players who want to be the front-line physical force and enjoy a class with a clear power fantasy.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Resonance Seeker · The Harmony-Finder</div><span class="dcard-tag">d8 · Resonant Chord · Omega</span></div>
-    <div class="dcard-body">Resonant Chord (bonus die given to any ally per rest — scales from d6 to d12). Frequency Mastery, Countersong. The Path most naturally aligned with the Fated Bond system — Bond Chord gives enlarged dice to Bonded allies. <strong>Callings:</strong> Lore-Keeper, Valor-Singer, Bond-Harmonist (can facilitate Bond formation). <em>Best for: players who want to support the party and engage with the world's lore and Bond systems.</em></div>
+    <div class="dcard-body">Resonant Chord (bonus die given to any ally per rest — scales from d6 to d12). Frequency Mastery, Countersong. The class most naturally aligned with the Fated Bond system — Bond Chord gives enlarged dice to Bonded allies. <strong>Callings:</strong> Lore-Keeper, Valor-Singer, Bond-Harmonist (can facilitate Bond formation). <em>Best for: players who want to support the party and engage with the world's lore and Bond systems.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Zodiac Priest · The Domain-Tender</div><span class="dcard-tag">d8 · Aetheric Benediction · Omega · Epic Tier</span></div>
-    <div class="dcard-body">Tends the memory of what the fallen gods were. Twelve Callings (one per zodiac sign domain). Aetheric Benediction (not suppressible by Ore). Legendary Beast Communion at Depth 7. Domain Embodiment at Depth 17. Epic Tier extends to Depth 30. <em>Best for: players who want the most cosmically connected Path and don't mind that their power grows slowly but reaches extraordinary heights.</em></div>
+    <div class="dcard-body">Tends the memory of what the fallen gods were. Twelve Callings (one per zodiac sign domain). Aetheric Benediction (not suppressible by Ore). Legendary Beast Communion at level 7. Domain Embodiment at level 17. Epic Tier extends to level 30. <em>Best for: players who want the most cosmically connected class and don't mind that their power grows slowly but reaches extraordinary heights.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Fade-Guardian · The Veil-Watcher</div><span class="dcard-tag">d10 · Veil Walk · Omega · Paladin Subclass</span></div>
@@ -419,15 +419,15 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Solar Guard · The Prepared</div><span class="dcard-tag">d10 · Surge of Will · Alpha/Beta</span></div>
-    <div class="dcard-body">Most versatile warrior. Surge of Will (Vitality restore as Instinct; extra Act 2x/rest). Extra Strikes at Depths 5/11/20. Indomitable (reroll failed Warding Resonances). No cosmic inheritance — pure trained will. <strong>Callings:</strong> Solar Chivalry, Psi-Warrior (Jade), Runic Knight (Norse). <em>Best for: players who want the highest damage output and fewest mechanical complications.</em></div>
+    <div class="dcard-body">Most versatile warrior. Surge of Will (restore hit points as a bonus action; extra action 2x/rest). Extra Attack at levels 5/11/20. Indomitable (reroll failed saving throws). No cosmic inheritance — pure trained will. <strong>Callings:</strong> Solar Chivalry, Psi-Warrior (Jade), Runic Knight (Norse). <em>Best for: players who want the highest damage output and fewest mechanical complications.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Rāśi-Siddha · The Ascetic</div><span class="dcard-tag">d8 · Tapas Points · Omega · Most Complete</span></div>
-    <div class="dcard-body">Internal fire as a resource. Three expenditure tiers (Satvic/Rajasic/Tamasic). Kanya Temple can cure Ashen Coil blight-rot. Unarmored Guard Rating from Attunement. Twelve Temple Callings (one per sign). <em>Best for: players who want a discipline-based martial artist with deep connection to the Scattered Temples and zodiac traditions.</em></div>
+    <div class="dcard-body">Internal fire as a resource. Three expenditure tiers (Satvic/Rajasic/Tamasic). Kanya Temple can cure Ashen Coil blight-rot. Unarmored Defense from Wisdom. Twelve Temple Callings (one per sign). <em>Best for: players who want a discipline-based martial artist with deep connection to the Scattered Temples and zodiac traditions.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Oathed Vanguard · The Sworn</div><span class="dcard-tag">d10 · Vitality of the Oath · Alpha</span></div>
-    <div class="dcard-body">Power contingent on an Oath sworn before the Loom of Fate. Vitality of the Oath (healing pool), Aether Smite (radiant damage on strikes), Aura of Oath (Warding Resonance bonus to nearby allies). <strong>Callings:</strong> Solar Compact (devotion), Loom's Justice (vengeance), Ancient Sideros (nature/protection). <em>Best for: players who want the Paladin fantasy with Sideros-specific divine stakes.</em></div>
+    <div class="dcard-body">Power contingent on an Oath sworn before the Loom of Fate. Vitality of the Oath (healing pool), Aether Smite (radiant damage on strikes), Aura of Oath (saving throw bonus to nearby allies). <strong>Callings:</strong> Solar Compact (devotion), Loom's Justice (vengeance), Ancient Sideros (nature/protection). <em>Best for: players who want the Paladin fantasy with Sideros-specific divine stakes.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Void-Hunter · The Coil-Tracker</div><span class="dcard-tag">d10 · Void Quarry · Beta</span></div>
@@ -435,23 +435,23 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Fate-Breaker · The Probability Thief</div><span class="dcard-tag">d8 · Probability Strike · Beta</span></div>
-    <div class="dcard-body">Number Masking (suppress a Fate Number from being read). Probability Strike (bonus damage scaling to 10d6). Cunning Act, Uncanny Dodge, Reliable Discipline. <strong>Callings:</strong> Probability Thief, Loom Operative (assassin), Street Philosopher (scout). <em>Best for: players who want the rogue fantasy with Fate Number system integration.</em></div>
+    <div class="dcard-body">Number Masking (suppress a Fate Number from being read). Probability Strike (bonus damage scaling to 10d6). Cunning Action, Uncanny Dodge, Reliable Talent. <strong>Callings:</strong> Probability Thief, Loom Operative (assassin), Street Philosopher (scout). <em>Best for: players who want the rogue fantasy with Fate Number system integration.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Star-Born · The Uncontrolled</div><span class="dcard-tag">d6 · Zodiac Surge Points · Omega</span></div>
-    <div class="dcard-body">Born already weaving — Surge Points convert to/from Aetheric Threads. Wild Surges on natural 1s (or deliberate pushing). Quickened/Empowered/Extended Workings. <strong>Callings:</strong> Zodiac Bloodline, Wild Surge Master, The Veil-Touched (shadow). <em>Best for: players who want raw weaving power with an element of productive unpredictability.</em></div>
+    <div class="dcard-body">Born already weaving — Surge Points convert to/from spell slots. Wild Surges on natural 1s (or deliberate pushing). Quickened/Empowered/Extended spells. <strong>Callings:</strong> Zodiac Bloodline, Wild Surge Master, The Veil-Touched (shadow). <em>Best for: players who want raw weaving power with an element of productive unpredictability.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
-    <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Scion-Pledged · The Contract</div><span class="dcard-tag">d8 · Patron Threads · Omega</span></div>
-    <div class="dcard-body">Patron Threads (refresh on Brief Attunement — the Patron owns the power). Patron's Mark (free ranged Working). Scion Boons (permanent abilities from deepening the contract). Patrons: Legendary Beast, one of the 13 Scions, or Aethar himself. <em>Best for: players who want the warlock fantasy with high political stakes and a patron relationship that drives campaign plot.</em></div>
+    <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Scion-Pledged · The Contract</div><span class="dcard-tag">d8 · Patron spell slots · Omega</span></div>
+    <div class="dcard-body">Patron spell slots (refresh on a Short Rest — the Patron owns the power). Patron's Mark (free ranged spell). Scion Boons (permanent abilities from deepening the contract). Patrons: Legendary Beast, one of the 13 Scions, or Aethar himself. <em>Best for: players who want the warlock fantasy with high political stakes and a patron relationship that drives campaign plot.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">Comet-Magus · The Formulation Scholar</div><span class="dcard-tag">d6 · Weave Recovery · Beta</span></div>
-    <div class="dcard-body">The Kallos-Sworn's scholarly tradition. Formulation Ledger (prepared Workings from research). Weave Recovery (partial Thread restore on Brief Attunement). Three Conclaves as Callings — Shifting Horizons (Aethar's former Conclave), Earthly Core, Veil-Walkers. <em>Best for: players who want the wizard fantasy, Argent Spire storyline access, and depth of Working variety.</em></div>
+    <div class="dcard-body">The Kallos-Sworn's scholarly tradition. Formulation Ledger (prepared spells from research). Weave Recovery (partial spell slot restore on a Short Rest). Three Conclaves as Callings — Shifting Horizons (Aethar's former Conclave), Earthly Core, Veil-Walkers. <em>Best for: players who want the wizard fantasy, Argent Spire storyline access, and depth of spell variety.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Primal Accord · The Accord-Walker</div><span class="dcard-tag">d8 · Aspect Manifestation · Alpha/Beta split</span></div>
-    <div class="dcard-body">The Accord-Walker does not worship the Legendary Beasts — they walk in accord with what the Beasts already are. Arcadian theology reads the Pantheonic Fall as a choice: the twelve gods redistributed their divinity into distributed biological presence. Dual resource: Aspect Manifestation (nature Working-equivalents) and Beast Resonance Pool (builds near Legendary Beast sacred sites). <strong>Callings:</strong> Grove-Tender, Storm-Caller, Moon-Walker, Earth-Shaper, Spore-Accord, Kore-kore Walker, Waka-tōhora. <em>Best for: players who want the Druid fantasy with deep Legendary Beast connections and Arcadia Major storyline access.</em></div>
+    <div class="dcard-body">The Accord-Walker does not worship the Legendary Beasts — they walk in accord with what the Beasts already are. Arcadian theology reads the Pantheonic Fall as a choice: the twelve gods redistributed their divinity into distributed biological presence. Dual resource: Aspect Manifestation (nature spell-equivalents) and Beast Resonance Pool (builds near Legendary Beast sacred sites). <strong>Callings:</strong> Grove-Tender, Storm-Caller, Moon-Walker, Earth-Shaper, Spore-Accord, Kore-kore Walker, Waka-tōhora. <em>Best for: players who want the Druid fantasy with deep Legendary Beast connections and Arcadia Major storyline access.</em></div>
   </div>
   <div class="dcard" onclick="this.classList.toggle('open')">
     <div class="dcard-head"><div class="dcard-name" style="color:var(--gold-bright)">★ Accord-Maker · The Living Machine Tradition</div><span class="dcard-tag">d8 · Infusions + Blueprints · Beta/Alpha</span></div>
@@ -462,7 +462,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(2,document.querySelectorAll('.step-btn')[1])">← Step II</button>
     <div class="nav-spacer"></div>
-    <button class="nav-btn-action nav-next" onclick="show(4,document.querySelectorAll('.step-btn')[3])">Attributes — Step IV →</button>
+    <button class="nav-btn-action nav-next" onclick="show(4,document.querySelectorAll('.step-btn')[3])">Abilities — Step IV →</button>
   </div>
 </div>
 </div>
@@ -477,57 +477,57 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-num" style="color:var(--step4);border-color:rgba(74,142,196,0.3);background:rgba(74,142,196,0.06)">Step IV</span>
       <span class="step-badge-tag">Cosmic Resonance</span>
     </div>
-    <h2 class="step-title" style="color:var(--step4)">Generate Resonance Attributes</h2>
+    <h2 class="step-title" style="color:var(--step4)">Generate Ability Scores</h2>
     <p class="step-desc">The six dimensions of how your soul aligns with cosmic forces — generated by the Loom's Gift, then shaped by your Kindred.</p>
   </div>
 
   <div class="sec">The Fated Scores Method</div>
   <div class="mbox">
     <div class="mbox-label">The Loom's Gift — Hybrid Generation</div>
-    <div class="mbox-title">Roll once per Attribute · Then swap two scores</div>
+    <div class="mbox-title">Roll once per ability · Then swap two scores</div>
     <div class="mbox-text">
-      <strong>Step 1 — Roll:</strong> Roll <em>4d6 and drop the lowest die</em> six times. Record each result next to a Resonance Attribute in the order rolled — Forcefulness, Swiftness, Endurance, Acuity, Attunement, Resonance.<br><br>
+      <strong>Step 1 — Roll:</strong> Roll <em>4d6 and drop the lowest die</em> six times. Record each result next to an ability in the order rolled — Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma.<br><br>
       <strong>Step 2 — Read:</strong> Before assigning, look at your six scores as they fell. This is the Loom's first suggestion for who you are.<br><br>
-      <strong>Step 3 — Swap:</strong> You may swap exactly <em>two scores</em> with each other — moving one score to a different Attribute. Only one swap is permitted. This represents the soul asserting one truth about itself against fate's initial arrangement.<br><br>
-      <strong>Step 4 — Apply Kindred increases:</strong> Add your Kindred's Attribute bonuses to the final scores.<br><br>
+      <strong>Step 3 — Swap:</strong> You may swap exactly <em>two scores</em> with each other — moving one score to a different ability. Only one swap is permitted. This represents the soul asserting one truth about itself against fate's initial arrangement.<br><br>
+      <strong>Step 4 — Apply Kindred increases:</strong> Add your Kindred's ability bonuses to the final scores.<br><br>
       <strong>The philosophy:</strong> The dice set the Loom's pattern. The swap is you. The Kindred bonus is blood. The final number is the soul.
     </div>
   </div>
 
-  <div class="sec">The Six Resonance Attributes</div>
+  <div class="sec">The Six Abilities</div>
   <div class="attr-grid">
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--alpha)">Forcefulness</div>
+      <div class="attr-name" style="color:var(--alpha)">Strength</div>
       <div class="attr-score" style="color:var(--alpha)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Strength</div>
     </div>
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--beta)">Swiftness</div>
+      <div class="attr-name" style="color:var(--beta)">Dexterity</div>
       <div class="attr-score" style="color:var(--beta)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Dexterity</div>
     </div>
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--gold)">Endurance</div>
+      <div class="attr-name" style="color:var(--gold)">Constitution</div>
       <div class="attr-score" style="color:var(--gold)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Constitution</div>
     </div>
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--green)">Acuity</div>
+      <div class="attr-name" style="color:var(--green)">Intelligence</div>
       <div class="attr-score" style="color:var(--green)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Intelligence</div>
     </div>
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--omega)">Attunement</div>
+      <div class="attr-name" style="color:var(--omega)">Wisdom</div>
       <div class="attr-score" style="color:var(--omega)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Wisdom</div>
     </div>
     <div class="attr-card">
-      <div class="attr-name" style="color:var(--alpha)">Resonance</div>
+      <div class="attr-name" style="color:var(--alpha)">Charisma</div>
       <div class="attr-score" style="color:var(--alpha)">—</div>
       <div class="attr-mod">modifier = (score − 10) ÷ 2</div>
       <div class="attr-replaces">Replaces: Charisma</div>
@@ -536,35 +536,35 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
 
   <div class="sec">Derived Statistics</div>
   <div class="formula">
-    VITALITY MAXIMUM = Accumulated total of (Vitality Die roll + Endurance modifier) at each Resonance Depth.<br>
-    At Depth 1: roll your Vitality Die, add Endurance modifier. Minimum 1. That is your starting Vitality.<br>
-    At each new Depth: roll your Vitality Die again, add Endurance modifier, add to your accumulated total.<br>
-    Always use the higher of your Kindred's Vitality Die or your Path's Vitality Die.<br><br>
-    GUARD RATING = 10 + armor bonus + Swiftness modifier (light/no armor)<br>
-    Unarmored Siddha: 10 + Attunement modifier + Mastery Bonus (while Tapas pool is full)<br>
-    Gear-Forged: 10 + Endurance modifier (constructed frame)<br><br>
-    MASTERY BONUS = +2 at Depths 1–4 · +3 at Depths 5–8 · +4 at Depths 9–12<br>
-    +5 at Depths 13–16 · +6 at Depths 17–20<br><br>
-    AMBIENT ATTUNEMENT = 10 + Attunement modifier + Mastery Bonus (if Perception Mastered)
+    HIT POINT MAXIMUM = Accumulated total of (Hit Die roll + Constitution modifier) at each level.<br>
+    At level 1: roll your Hit Die, add Constitution modifier. Minimum 1. That is your starting hit points.<br>
+    At each new level: roll your Hit Die again, add Constitution modifier, add to your accumulated total.<br>
+    Always use the higher of your Kindred's Hit Die or your class's Hit Die.<br><br>
+    ARMOR CLASS = 10 + armor bonus + Dexterity modifier (light/no armor)<br>
+    Unarmored Siddha: 10 + Wisdom modifier + Proficiency Bonus (while Tapas pool is full)<br>
+    Gear-Forged: 10 + Constitution modifier (constructed frame)<br><br>
+    PROFICIENCY BONUS = +2 at levels 1–4 · +3 at levels 5–8 · +4 at levels 9–12<br>
+    +5 at levels 13–16 · +6 at levels 17–20<br><br>
+    PASSIVE PERCEPTION = 10 + Wisdom modifier + Proficiency Bonus (if Perception proficient)
   </div>
 
-  <div class="sec">Which Attribute Matters Most for Your Path</div>
+  <div class="sec">Which ability Matters Most for Your class</div>
   <div class="decision-grid">
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Forcefulness-primary Paths</div><span class="dcard-tag">Physical Force</span></div>
-      <div class="dcard-body"><strong>Primal Jarl, Solar Guard, Oathed Vanguard (for strikes).</strong> Put your highest score here if you want to hit hard and often. Forcefulness also governs Athletics and most physical feats of strength. Primal Jarl in Wrath State adds Forcefulness to melee damage — every point matters.</div>
+      <div class="dcard-head"><div class="dcard-name">Strength-primary classes</div><span class="dcard-tag">Physical Force</span></div>
+      <div class="dcard-body"><strong>Primal Jarl, Solar Guard, Oathed Vanguard (for strikes).</strong> Put your highest score here if you want to hit hard and often. Strength also governs Athletics and most physical feats of strength. Primal Jarl in Wrath State adds Strength to melee damage — every point matters.</div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Attunement-primary Paths</div><span class="dcard-tag">Cosmic Sensitivity</span></div>
-      <div class="dcard-body"><strong>Rāśi-Siddha, Zodiac Priest, Ashé-Medium, Stellar Cartographer, most Omega Paths.</strong> Attunement governs Tapas Points, Perception, Insight, healing, and most Warding Resonances against mental forces. If your Path is about perceiving and responding to the world rather than imposing force on it, Attunement is your primary Attribute.</div>
+      <div class="dcard-head"><div class="dcard-name">Wisdom-primary classes</div><span class="dcard-tag">Cosmic Sensitivity</span></div>
+      <div class="dcard-body"><strong>Rāśi-Siddha, Zodiac Priest, Ashé-Medium, Stellar Cartographer, most Omega classes.</strong> Wisdom governs Tapas Points, Perception, Insight, healing, and most saving throws against mental forces. If your class is about perceiving and responding to the world rather than imposing force on it, Wisdom is your primary ability.</div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Resonance-primary Paths</div><span class="dcard-tag">Magnetic Presence</span></div>
-      <div class="dcard-body"><strong>Ashé-Medium, Stellar Cartographer, Resonance Seeker, Star-Born, Scion-Pledged.</strong> Resonance governs all social Disciplines, the Fated Bond Active Resonances, and Weaving for Paths that use it as their Weaving Attribute. A high Resonance is the difference between a Resonance Seeker who gives their allies d6 Chords and one who gives d12s.</div>
+      <div class="dcard-head"><div class="dcard-name">Charisma-primary classes</div><span class="dcard-tag">Magnetic Presence</span></div>
+      <div class="dcard-body"><strong>Ashé-Medium, Stellar Cartographer, Resonance Seeker, Star-Born, Scion-Pledged.</strong> Charisma governs all social skills, the Fated Bond ability checks, and spellcasting for classes that use it as their spellcasting ability. A high Resonance is the difference between a Resonance Seeker who gives their allies d6 Chords and one who gives d12s.</div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Acuity-primary Paths</div><span class="dcard-tag">Pattern Recognition</span></div>
-      <div class="dcard-body"><strong>Comet-Magus, Geode-Pilot.</strong> Acuity governs Aetheric Lore, Investigation, History, Nature, and the Weaving Attribute for Paths that draw on analytical intelligence. A high-Acuity Comet-Magus prepares more Formulations per Deep Attunement and has a higher Working Threshold for everything they weave.</div>
+      <div class="dcard-head"><div class="dcard-name">Intelligence-primary classes</div><span class="dcard-tag">Pattern Recognition</span></div>
+      <div class="dcard-body"><strong>Comet-Magus, Geode-Pilot.</strong> Intelligence governs Arcana, Investigation, History, Nature, and the spellcasting ability for classes that draw on analytical intelligence. A high-Intelligence Comet-Magus prepares more Formulations per Long Rest and has a higher spell save DC for everything they weave.</div>
     </div>
   </div>
 
@@ -615,8 +615,8 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
     <div class="info">
       <div class="info-label">Fated Bond Tiers</div>
       <div class="info-text">
-        <strong>★ Paired Bond</strong> — within 5 points of another character. Shared Pulse, Resonant Awareness.<br>
-        <strong>★★★ Triad</strong> — three characters within 4 points. Whisper Bond telepathy, Vitality transfer.<br>
+        <strong>★ Paired Bond</strong> — within 5 points of another character. Shared round, Resonant Awareness.<br>
+        <strong>★★★ Triad</strong> — three characters within 4 points. Whisper Bond telepathy, hit points transfer.<br>
         <strong>★★★★ Quad</strong> — four characters within 2 points. Full telepathy, Death Resistance.<br>
         <strong>★★★★★ Quint</strong> — five souls within 1 point. Never recorded.
       </div>
@@ -632,24 +632,24 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="three-col">
     <div class="info" style="border-color:rgba(212,114,74,0.3);background:rgba(212,114,74,0.04)">
       <div class="info-label" style="color:var(--alpha)">Alpha · Roll 1</div>
-      <div class="info-text">Leaders, vanguards, initiators. Naturally take charge, naturally draw others into motion. Not necessarily domineering — some Alphas lead by example, some by force, some by being the one who speaks first. <strong>+2 to Resonance Discipline checks when leading a group.</strong></div>
+      <div class="info-text">Leaders, vanguards, initiators. Naturally take charge, naturally draw others into motion. Not necessarily domineering — some Alphas lead by example, some by force, some by being the one who speaks first. <strong>+2 to Resonance skill checks when leading a group.</strong></div>
     </div>
     <div class="info" style="border-color:rgba(74,142,196,0.3);background:rgba(74,142,196,0.04)">
       <div class="info-label" style="color:var(--beta)">Beta · Rolls 2–5</div>
-      <div class="info-text">Community backbone. Most characters are Beta — adaptable, functional, the ones who actually keep things running. Not a lesser designation. The Kallos-Sworn's institutional memory is primarily Beta. <strong>+1 to all Discipline checks when assisting another character.</strong></div>
+      <div class="info-text">Community backbone. Most characters are Beta — adaptable, functional, the ones who actually keep things running. Not a lesser designation. The Kallos-Sworn's institutional memory is primarily Beta. <strong>+1 to all skill checks when assisting another character.</strong></div>
     </div>
     <div class="info" style="border-color:rgba(144,102,200,0.3);background:rgba(144,102,200,0.04)">
       <div class="info-label" style="color:var(--omega)">Omega · Roll 6</div>
-      <div class="info-text">Introspective catalysts. Rare — roughly 1 in 6. Deep Aetheric sensitivity, natural access to weaving, carry the world's emotional weather in their bodies. Male Omegas can carry children when in a recognized Fated Bond with an Alpha. <strong>Weaving Attributes are treated as one tier higher for the purpose of Working Threshold calculations.</strong></div>
+      <div class="info-text">Introspective catalysts. Rare — roughly 1 in 6. Deep Aetheric sensitivity, natural access to weaving, carry the world's emotional weather in their bodies. Male Omegas can carry children when in a recognized Fated Bond with an Alpha. <strong>Spellcasting abilities are treated as one tier higher for the purpose of spell save DC calculations.</strong></div>
     </div>
   </div>
 
   <div class="sec">Zodiac Sign — Choose or Determine</div>
-  <p class="lore">Your zodiac sign is the cosmic force the Loom has designated you to express. It determines your Zodiac Attunement (Feat) at Depth 4, your Kindred-Zodiac Resonance ability, and which Legendary Beast will eventually recognize you as a peer.</p>
+  <p class="lore">Your zodiac sign is the cosmic force the Loom has designated you to express. It determines your Zodiac Attunement (Feat) at level 4, your Kindred-Zodiac Resonance ability, and which Legendary Beast will eventually recognize you as a peer.</p>
 
   <div class="note">
     <div class="note-title">Gear-Forged Exception</div>
-    <div class="note-text">Gear-Forged do not choose their sign — it is determined by their Geode heart's calibration, decided at construction. A Gear-Forged player chooses their sign at character creation as part of deciding what their Geode was calibrated to. They receive their Zodiac Attunement at Depth 1 rather than Depth 4.</div>
+    <div class="note-text">Gear-Forged do not choose their sign — it is determined by their Geode heart's calibration, decided at construction. A Gear-Forged player chooses their sign at character creation as part of deciding what their Geode was calibrated to. They receive their Zodiac Attunement at level 1 rather than level 4.</div>
   </div>
 
   <div class="decision-grid">
@@ -668,7 +668,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(4,document.querySelectorAll('.step-btn')[3])">← Step IV</button>
     <div class="nav-spacer"></div>
-    <button class="nav-btn-action nav-next" onclick="show(6,document.querySelectorAll('.step-btn')[5])">Origin — Step VI →</button>
+    <button class="nav-btn-action nav-next" onclick="show(6,document.querySelectorAll('.step-btn')[5])">Background — Step VI →</button>
   </div>
 </div>
 </div>
@@ -683,25 +683,25 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-num" style="color:var(--step6);border-color:rgba(192,120,68,0.3);background:rgba(192,120,68,0.06)">Step VI</span>
       <span class="step-badge-tag">The Life Before</span>
     </div>
-    <h2 class="step-title" style="color:var(--step6)">Choose Your Origin</h2>
-    <p class="step-desc">The thread of your life before the Path found you — where you came from, what shaped you, what the Loom was doing with you before you knew to look.</p>
+    <h2 class="step-title" style="color:var(--step6)">Choose Your background</h2>
+    <p class="step-desc">The thread of your life before the class found you — where you came from, what shaped you, what the Loom was doing with you before you knew to look.</p>
   </div>
 
-  <p class="lore">Your Origin is not your Path. It is what came before — the experiences and relationships and choices that made you the kind of person the Path would eventually call. A Comet-Magus with a Merchant Origin brings a particular kind of pragmatism to their formulations. A Primal Jarl with a Scholarly Origin fights differently than one with a Wanderer Origin. <strong>The Origin shapes the person; the Path shapes the power.</strong></p>
+  <p class="lore">Your background is not your class. It is what came before — the experiences and relationships and choices that made you the kind of person the class would eventually call. A Comet-Magus with a Merchant background brings a particular kind of pragmatism to their formulations. A Primal Jarl with a Scholarly background fights differently than one with a Wanderer background. <strong>The background shapes the person; the class shapes the power.</strong></p>
 
-  <div class="sec">What Your Origin Gives You</div>
+  <div class="sec">What Your background Gives You</div>
   <div class="two-col">
     <div class="info">
-      <div class="info-label">Two Mastered Disciplines</div>
-      <div class="info-text">Specific Disciplines from the list below — fully Mastered from the start. Add your full Mastery Bonus to these rolls.</div>
+      <div class="info-label">Two proficient skills</div>
+      <div class="info-text">Specific skills from the list below — fully proficient from the start. Add your full Proficiency Bonus to these rolls.</div>
     </div>
     <div class="info">
       <div class="info-label">One Tool or Language</div>
-      <div class="info-text">Either Mastery in a specific tool set (artisan's tools, thieves' tools, musical instrument, etc.) or fluency in one additional language.</div>
+      <div class="info-text">Either proficiency in a specific tool set (artisan's tools, thieves' tools, musical instrument, etc.) or fluency in one additional language.</div>
     </div>
     <div class="info">
-      <div class="info-label">Origin Ability</div>
-      <div class="info-text">A specific passive or active ability unique to this Origin — something the character learned to do well enough that it carries into their adventuring life.</div>
+      <div class="info-label">Background Ability</div>
+      <div class="info-text">A specific passive or active ability unique to this background — something the character learned to do well enough that it carries into their adventuring life.</div>
     </div>
     <div class="info">
       <div class="info-label">Flavor Profile</div>
@@ -710,7 +710,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
 
   <!-- ORIGINS (generated from canon/origins.json + origin_groups.json) -->
-  <div class="sec">Scholarly · 5 Origins</div>
+  <div class="sec">Scholarly · 5 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -720,7 +720,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Aetheric Lore, History. <strong>Tool or language:</strong> Calligrapher's supplies · One of: Old Kallosian, Eldren script, or Conclave notation. <strong>Feature — Formulation Fragment:</strong> You retain a suppressed Comet-Magi Formulation — a Working the Conclaves consider too dangerous to teach formally. Once per Deep Attunement, attempt to express it: Working Threshold check (Threshold 15). On success: produce a 2nd-tier Working effect (agreed at character creation). On failure: the fragment destabilizes, dealing 1d6 psychic damage. <strong>Equipment:</strong> Scholar's pack, Comet-Magi initiate's robe, personal Formulation Ledger with notes, 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Arcana, History. <strong>Tool or language:</strong> Calligrapher's supplies · One of: Old Kallosian, Eldren script, or Conclave notation. <strong>Feature — Formulation Fragment:</strong> You retain a suppressed Comet-Magi Formulation — a spell the Conclaves consider too dangerous to teach formally. Once per Long Rest, attempt to express it: spellcasting ability check (DC 15). On success: produce a 2nd-level spell effect (agreed at character creation). On failure: the fragment destabilizes, dealing 1d6 psychic damage. <strong>Equipment:</strong> Scholar's pack, Comet-Magi initiate's robe, personal Formulation Ledger with notes, 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -731,7 +731,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Religion (Siddha tradition), Medicine. <strong>Tool or language:</strong> Herbalist's supplies · Classical language of your temple's sign-culture. <strong>Feature — Temple Blessing:</strong> Your sign's Temple has acknowledged your training. Once per Deep Attunement, spend 10 minutes in meditation to invoke your sign's temple blessing — a minor Working effect tied to your sign's domain requiring no Aetheric Thread. Game Master determines the specific effect (Mesha = weapon enhancement; Kanya = remove Corrupted; Vrishchika = read emotional history of touched object; etc.). <strong>Equipment:</strong> Prayer beads, healer's kit (10 uses), traveler's clothes, your sign's temple's foundational mantra text, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Religion (Siddha tradition), Medicine. <strong>Tool or language:</strong> Herbalist's supplies · Classical language of your temple's sign-culture. <strong>Feature — Temple Blessing:</strong> Your sign's Temple has acknowledged your training. Once per Long Rest, spend 10 minutes in meditation to invoke your sign's temple blessing — a minor spell effect tied to your sign's domain requiring no spell slot. Game Master determines the specific effect (Mesha = weapon enhancement; Kanya = remove Corrupted; Vrishchika = read emotional history of touched object; etc.). <strong>Equipment:</strong> Prayer beads, healer's kit (10 uses), traveler's clothes, your sign's temple's foundational mantra text, 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -742,7 +742,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Investigation, Insight. <strong>Tool or language:</strong> Forgery kit · One language of your choice. <strong>Feature — Pattern Recognition:</strong> When you succeed on an Insight Active Resonance, you may ask the Game Master one yes/no question about whether the situation contains a concealed element — a hidden agenda, a false identity, a missing piece of information. The Game Master must answer honestly. Cannot use this twice in the same scene. <strong>Equipment:</strong> Forgery kit, coded journal (Threshold 18 to decipher), Loom of Fate contact cipher (reaches a specific handler — if still active), 20 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Investigation, Insight. <strong>Tool or language:</strong> Forgery kit · One language of your choice. <strong>Feature — Pattern Recognition:</strong> When you succeed on an Insight check, you may ask the Game Master one yes/no question about whether the situation contains a concealed element — a hidden agenda, a false identity, a missing piece of information. The Game Master must answer honestly. Cannot use this twice in the same scene. <strong>Equipment:</strong> Forgery kit, coded journal (DC 18 to decipher), Loom of Fate contact cipher (reaches a specific handler — if still active), 20 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -753,7 +753,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Nature, Investigation. <strong>Tool or language:</strong> Alchemist's supplies · Dunmarim technical notation. <strong>Feature — Scientific Method:</strong> Resonant Fortune on all Warding Resonances against being surprised, Soul-Swayed, or Dread-Struck by Aetheric phenomena — you recognize the mechanism. Additionally: identify any Aetheric Artifact's school and approximate tier by examining it for 1 minute (no Working required). <strong>Equipment:</strong> Alchemist's supplies, research journal (valuable to multiple factions), Order of Pure Reason credentials (opens or closes doors), 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Nature, Investigation. <strong>Tool or language:</strong> Alchemist's supplies · Dunmarim technical notation. <strong>Feature — Scientific Method:</strong> Advantage on all saving throws against being surprised, Charmed, or Frightened by Aetheric phenomena — you recognize the mechanism. Additionally: identify any magic item's school and approximate tier by examining it for 1 minute (no spell required). <strong>Equipment:</strong> Alchemist's supplies, research journal (valuable to multiple factions), Order of Pure Reason credentials (opens or closes doors), 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -764,11 +764,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Aetheric Lore, Perception. <strong>Tool or language:</strong> Navigator's tools (star charts, astrolabe) · One additional language. <strong>Feature — Celestial Memory:</strong> You have memorized the current position of every major celestial body. Under open sky: always know the exact time, date, season, and geographic position — no tools required. Underground or indoors: know precisely how long you've been away from the sky. The Centaur-Kin recognize this as a lesser form of their Stellar Cartography — they are not wrong. Additionally: Resonant Fortune on Aetheric Lore Active Resonances related to astronomical or zodiac timing. <strong>Equipment:</strong> Navigator's tools, a personal star log spanning several years of observations, traveler's clothes, 12 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Arcana, Perception. <strong>Tool or language:</strong> Navigator's tools (star charts, astrolabe) · One additional language. <strong>Feature — Celestial Memory:</strong> You have memorized the current position of every major celestial body. Under open sky: always know the exact time, date, season, and geographic position — no tools required. Underground or indoors: know precisely how long you've been away from the sky. The Centaur-Kin recognize this as a lesser form of their Stellar Cartography — they are not wrong. Additionally: Advantage on Arcana checks related to astronomical or zodiac timing. <strong>Equipment:</strong> Navigator's tools, a personal star log spanning several years of observations, traveler's clothes, 12 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Merchant · 4 Origins</div>
+  <div class="sec">Merchant · 4 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -778,7 +778,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Persuasion, Deception. <strong>Tool or language:</strong> Navigator's tools · Trader's Common (trade pidgin, understood at all major ports). <strong>Feature — Guild Contacts:</strong> In any city or major trading post, find a Guild contact within 1d4 hours. The contact can provide: current commodity prices; local political summary; one night's safe house; hiring intelligence. The contact operates on mutual benefit — not loyalty. Asking for something that risks them costs a favor. The Game Master tracks what favors you owe. <strong>Equipment:</strong> Guild signet ring, merchant's scale, letter of credit worth 50 Gold Marks (redeemable at any Guild office), fine clothes, 25 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Persuasion, Deception. <strong>Tool or language:</strong> Navigator's tools · Trader's Common (trade pidgin, understood at all major ports). <strong>Feature — Guild Contacts:</strong> In any city or major trading post, find a Guild contact within 1d4 hours. The contact can provide: current commodity prices; local political summary; one night's safe house; hiring intelligence. The contact operates on mutual benefit — not loyalty. Asking for something that risks them costs a favor. The Game Master tracks what favors you owe. <strong>Equipment:</strong> Guild signet ring, merchant's scale, letter of credit worth 50 Gold Marks (redeemable at any Guild office), fine clothes, 25 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -789,7 +789,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Athletics, History (material culture). <strong>Tool or language:</strong> Smith's tools, Mason's tools · Dunmarim (spoken and written). <strong>Feature — Master's Hand:</strong> When you craft using your Mastered tools, the result is always one quality tier higher than the materials would normally allow. Additionally: identify the origin, approximate age, and quality of any worked metal or stone object in 1 minute. This includes Aetheric Artifacts made of metal or stone — you know they've been worked even if you don't know how. <strong>Equipment:</strong> Smith's tools, a masterwork personal weapon or tool (worth twice standard price), Dunmarim letter of reference, 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Athletics, History (material culture). <strong>Tool or language:</strong> Smith's tools, Mason's tools · Dunmarim (spoken and written). <strong>Feature — Master's Hand:</strong> When you craft using your proficient tools, the result is always one quality tier higher than the materials would normally allow. Additionally: identify the origin, approximate age, and quality of any worked metal or stone object in 1 minute. This includes magic items made of metal or stone — you know they've been worked even if you don't know how. <strong>Equipment:</strong> Smith's tools, a masterwork personal weapon or tool (worth twice standard price), Dunmarim letter of reference, 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -800,7 +800,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Deception, Intimidation. <strong>Tool or language:</strong> Thieves' tools · Tide-Cant (the Port Damaris street pidgin; its coded trade forms are recognized in any underground economy). <strong>Feature — City Infrastructure:</strong> Port Damaris runs on two ledgers — the Brethren Court's open port and the Whisper Walk's market in secrets beneath it; you worked the second. In any city you've spent at least a week in, you know its hidden infrastructure. Upon arriving in a new city, after 24 hours of observation, identify: one safe house, one official susceptible to bribery (and their price), one black market contact. The Game Master provides these as specific NPCs — not abstractions. <strong>Equipment:</strong> Thieves' tools, dark common clothes, a broker's chit from the Market of Chains, 30 Gold Marks (mixed denominations, nothing traceable).</div>
+      <div class="ob-val"><strong>Skills:</strong> Deception, Intimidation. <strong>Tool or language:</strong> Thieves' tools · Tide-Cant (the Port Damaris street pidgin; its coded trade forms are recognized in any underground economy). <strong>Feature — City Infrastructure:</strong> Port Damaris runs on two ledgers — the Brethren Court's open port and the Whisper Walk's market in secrets beneath it; you worked the second. In any city you've spent at least a week in, you know its hidden infrastructure. Upon arriving in a new city, after 24 hours of observation, identify: one safe house, one official susceptible to bribery (and their price), one black market contact. The Game Master provides these as specific NPCs — not abstractions. <strong>Equipment:</strong> Thieves' tools, dark common clothes, a broker's chit from the Market of Chains, 30 Gold Marks (mixed denominations, nothing traceable).</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -811,11 +811,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Deception, Insight. <strong>Tool or language:</strong> Navigator's tools · Two additional languages (cross-cultural trade requires range). <strong>Feature — Cultural Fluency:</strong> You have spent enough time with at least three Kindred cultures that you understand their social assumptions intuitively. You are never accidentally offensive when you know you're in unfamiliar cultural territory — you ask the right questions first. NPCs from Kindreds you've traded with start at Friendly disposition rather than Neutral. Additionally: Resonant Fortune on Insight Active Resonances when trying to understand a cultural or social motive rather than a personal one. <strong>Equipment:</strong> Fine clothes (culturally appropriate for two different regions), a trading ledger with coded notes on contacts across three territories, 20 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Deception, Insight. <strong>Tool or language:</strong> Navigator's tools · Two additional languages (cross-cultural trade requires range). <strong>Feature — Cultural Fluency:</strong> You have spent enough time with at least three Kindred cultures that you understand their social assumptions intuitively. You are never accidentally offensive when you know you're in unfamiliar cultural territory — you ask the right questions first. NPCs from Kindreds you've traded with start at Friendly disposition rather than Neutral. Additionally: Advantage on Insight checks when trying to understand a cultural or social motive rather than a personal one. <strong>Equipment:</strong> Fine clothes (culturally appropriate for two different regions), a trading ledger with coded notes on contacts across three territories, 20 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Shadow · 5 Origins</div>
+  <div class="sec">Shadow · 5 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -825,7 +825,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Stealth, Deception. <strong>Tool or language:</strong> Thieves' tools or Poisoner's kit (your choice) · Coil operational cipher. <strong>Feature — Coil Pattern Recognition:</strong> Resonant Fortune on Insight and Investigation Active Resonances when investigating Coil activity, agents, or operations. Additionally: once per session, ask the Game Master whether a specific person, organization, or location has any Coil connection — answered based on what your operational knowledge would realistically reveal. Your knowledge has gaps and dates — this is not omniscience. <strong>Equipment:</strong> Dark travel clothes, forged identity document (one alias), a Coil dead-letter drop location (Game Master decides if it's still monitored), 20 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Stealth, Deception. <strong>Tool or language:</strong> Thieves' tools or Poisoner's kit (your choice) · Coil operational cipher. <strong>Feature — Coil Pattern Recognition:</strong> Advantage on Insight and Investigation checks when investigating Coil activity, agents, or operations. Additionally: once per session, ask the Game Master whether a specific person, organization, or location has any Coil connection — answered based on what your operational knowledge would realistically reveal. Your knowledge has gaps and dates — this is not omniscience. <strong>Equipment:</strong> Dark travel clothes, forged identity document (one alias), a Coil dead-letter drop location (Game Master decides if it's still monitored), 20 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -836,7 +836,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Athletics, Survival. <strong>Tool or language:</strong> One artisan's tool (your garrison role) · Trench Keeper operational shorthand. <strong>Feature — Void-Hardened:</strong> Resonant Fortune on Warding Resonances against Void-Touched Exposure and against Dread-Struck effects from undead and Void-energy manifestations. Additionally: you automatically succeed on Attunement Warding Resonances to detect Void-energy presence within 30 ft. You've spent enough time near it to recognize the specific quality of its absence. <strong>Equipment:</strong> Medium armor (garrison issue — functional, technically still military property), personal weapon, Trench Keeper's compass (always points toward the Maw's center), 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Athletics, Survival. <strong>Tool or language:</strong> One artisan's tool (your garrison role) · Trench Keeper operational shorthand. <strong>Feature — Void-Hardened:</strong> Advantage on saving throws against Void-Touched Exposure and against Frightened effects from undead and Void-energy manifestations. Additionally: you automatically succeed on Wisdom saving throws to detect Void-energy presence within 30 ft. You've spent enough time near it to recognize the specific quality of its absence. <strong>Equipment:</strong> Medium armor (garrison issue — functional, technically still military property), personal weapon, Trench Keeper's compass (always points toward the Maw's center), 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -847,7 +847,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Survival, Nature. <strong>Tool or language:</strong> Herbalist's supplies · One regional language (Steppe-tongue, Boreal dialects, Bog-cant, etc.). <strong>Feature — Wanderer's Memory:</strong> You can always find food and fresh water in natural environments — not abundantly, but sufficiently. You can navigate by stars, landmarks, and environmental reading without tools and cannot be lost in natural terrain. In urban environments, you find the natural infrastructure instinctively — Resonant Fortune on Investigation Active Resonances to find exits, weak points, or natural resources in built environments. <strong>Equipment:</strong> A staff, a hunting trap, a bedroll, traveler's clothes, a trophy from your home environment (tooth, feather, stone — with personal significance), 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Survival, Nature. <strong>Tool or language:</strong> Herbalist's supplies · One regional language (Steppe-tongue, Boreal dialects, Bog-cant, etc.). <strong>Feature — Wanderer's Memory:</strong> You can always find food and fresh water in natural environments — not abundantly, but sufficiently. You can navigate by stars, landmarks, and environmental reading without tools and cannot be lost in natural terrain. In urban environments, you find the natural infrastructure instinctively — Advantage on Investigation checks to find exits, weak points, or natural resources in built environments. <strong>Equipment:</strong> A staff, a hunting trap, a bedroll, traveler's clothes, a trophy from your home environment (tooth, feather, stone — with personal significance), 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -858,7 +858,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Persuasion, History. <strong>Tool or language:</strong> One gaming set (politics is played at game tables) · One additional language. <strong>Feature — Position of Privilege:</strong> Your bearing and manner communicate authority even after your title is gone. NPCs give you the benefit of the doubt in formal situations — you are assumed to belong until specifically challenged. Additionally: once per session, invoke a former contact from your house days — someone who remembers owing you something, or who prefers you think well of them. The Game Master determines their current disposition and what they can offer. <strong>Equipment:</strong> Fine clothes (slightly worn — quality visible despite age), a signet ring from your former house (controversial to display), a letter of introduction to one surviving ally, 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Persuasion, History. <strong>Tool or language:</strong> One gaming set (politics is played at game tables) · One additional language. <strong>Feature — Position of Privilege:</strong> Your bearing and manner communicate authority even after your title is gone. NPCs give you the benefit of the doubt in formal situations — you are assumed to belong until specifically challenged. Additionally: once per session, invoke a former contact from your house days — someone who remembers owing you something, or who prefers you think well of them. The Game Master determines their current disposition and what they can offer. <strong>Equipment:</strong> Fine clothes (slightly worn — quality visible despite age), a signet ring from your former house (controversial to display), a letter of introduction to one surviving ally, 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -869,11 +869,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Sleight of Hand, Stealth. <strong>Tool or language:</strong> Thieves' tools, Disguise kit · the street-cant of one major city. <strong>Feature — Gutter Knowledge:</strong> You learned how a city really works from below. You can travel between any two points in a settlement at twice the normal pace by alleys, rooftops, and ways others don't know. In any city you can find a fence, a safehouse, a no-questions healer, or a hot meal — and you sense a setup or a tail before it closes around you. <strong>Equipment:</strong> Thieves' tools, a concealed knife, a disguise kit, a small trinket you've never been desperate enough to sell, ragged clothes, 8 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Sleight of Hand, Stealth. <strong>Tool or language:</strong> Thieves' tools, Disguise kit · the street-cant of one major city. <strong>Feature — Gutter Knowledge:</strong> You learned how a city really works from below. You can travel between any two points in a settlement at twice the normal pace by alleys, rooftops, and ways others don't know. In any city you can find a fence, a safehouse, a no-questions healer, or a hot meal — and you sense a setup or a tail before it closes around you. <strong>Equipment:</strong> Thieves' tools, a concealed knife, a disguise kit, a small trinket you've never been desperate enough to sell, ragged clothes, 8 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Wanderer · 4 Origins</div>
+  <div class="sec">Wanderer · 4 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -883,7 +883,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Perception, Survival (navigation). <strong>Tool or language:</strong> Navigator's tools, Water vehicles · Waka-Tongue (spoken); Pre-Fall Star Charts notation. <strong>Feature — Ara Waka Navigation:</strong> You read the world the way the Ara Waka tradition teaches. You always know the direction and approximate distance to genuine safety (and cannot be fooled by illusions), you cannot be lost under open sky, and you always know cardinal directions and the approximate time without tools. By reading wave, cloud, and wind for ten minutes you predict local weather up to 48 hours ahead — no roll, no Working. On any vessel you crew, travel time is reduced by 20%. The Mirror Sea blocks all of this; the first time you enter it, make an Attunement Warding Resonance (Threshold 14) or gain one level of Aetheric Depletion from the disorientation. <strong>Equipment:</strong> Navigator's tools, a partial Pre-Fall Star Chart (genuine data, illegible in places), a small carved wayfinding compass (personal, non-Aetheric), sailor's clothes, 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Perception, Survival (navigation). <strong>Tool or language:</strong> Navigator's tools, Water vehicles · Waka-Tongue (spoken); Pre-Fall Star Charts notation. <strong>Feature — Ara Waka Navigation:</strong> You read the world the way the Ara Waka tradition teaches. You always know the direction and approximate distance to genuine safety (and cannot be fooled by illusions), you cannot be lost under open sky, and you always know cardinal directions and the approximate time without tools. By reading wave, cloud, and wind for ten minutes you predict local weather up to 48 hours ahead — no roll, no spell. On any vessel you crew, travel time is reduced by 20%. The Mirror Sea blocks all of this; the first time you enter it, make a Wisdom saving throw (DC 14) or gain one level of Aetheric Depletion from the disorientation. <strong>Equipment:</strong> Navigator's tools, a partial Pre-Fall Star Chart (genuine data, illegible in places), a small carved wayfinding compass (personal, non-Aetheric), sailor's clothes, 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -894,7 +894,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Animal Handling, Athletics. <strong>Tool or language:</strong> Land vehicles; Land mounts · Steppe-tongue (understood by Centaur-Kin communities). <strong>Feature — Born to the Saddle:</strong> Resonant Fortune on Animal Handling Active Resonances involving mounts, including unusual mounts (Centaur-Kin, oversized creatures). When mounted: movement speed +10 ft; cannot be dismounted without consent unless you fail Swiftness Warding Resonance (Threshold 15). Additionally: make Strike Resonances with ranged weapons while mounted without Resonant Discord from mount movement. <strong>Equipment:</strong> A riding horse (Steppe-bred, worth 100 Gold Marks), shortbow with 40 arrows, Steppe riding clothes, a clan-mark brand or tattoo (identifies you to Steppe communities), 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Animal Handling, Athletics. <strong>Tool or language:</strong> Land vehicles; Land mounts · Steppe-tongue (understood by Centaur-Kin communities). <strong>Feature — Born to the Saddle:</strong> Advantage on Animal Handling checks involving mounts, including unusual mounts (Centaur-Kin, oversized creatures). When mounted: movement speed +10 ft; cannot be dismounted without consent unless you fail a Dexterity saving throw (DC 15). Additionally: make attack rolls with ranged weapons while mounted without Disadvantage from mount movement. <strong>Equipment:</strong> A riding horse (Steppe-bred, worth 100 Gold Marks), shortbow with 40 arrows, Steppe riding clothes, a clan-mark brand or tattoo (identifies you to Steppe communities), 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -905,7 +905,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Aetheric Lore, Persuasion or Stealth (your field role). <strong>Tool or language:</strong> Calligrapher's supplies · Old Kallosian (Kallos-Sworn internal notation). <strong>Feature — Kallos-Sworn Access:</strong> You retain credentials at your departure Circle (Circles 1–4 for this Origin — higher Circles are Path-level). In any city with a Kallos-Sworn House: access to the House's common room, non-restricted library, and communication relay; recognized by Kallos-Sworn members at your Circle and below; Resonant Fortune on Aetheric Lore Active Resonances when consulting Kallos-Sworn records. <strong>Equipment:</strong> Kallos-Sworn credential seal (your Circle insignia), Kallos-Sworn working clothes, a copy of the founding vow ("Never Again"), 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Arcana, Persuasion or Stealth (your field role). <strong>Tool or language:</strong> Calligrapher's supplies · Old Kallosian (Kallos-Sworn internal notation). <strong>Feature — Kallos-Sworn Access:</strong> You retain credentials at your departure Circle (Circles 1–4 for this background — higher Circles are class-level). In any city with a Kallos-Sworn House: access to the House's common room, non-restricted library, and communication relay; recognized by Kallos-Sworn members at your Circle and below; Advantage on Arcana checks when consulting Kallos-Sworn records. <strong>Equipment:</strong> Kallos-Sworn credential seal (your Circle insignia), Kallos-Sworn working clothes, a copy of the founding vow ("Never Again"), 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -916,11 +916,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Aetheric Lore, Survival. <strong>Tool or language:</strong> Cartographer's tools · Ceque notation (partial — functional for recording walks). <strong>Feature — Grid Sense (Practiced):</strong> You can feel the presence of Ceque Line nodes within 300 ft — a faint warmth that intensifies near active nodes. You know whether a node is dormant, active, or reactivating with the wrong energy. You have walked at least one partial Ceque Line and carry its temporary attunement — choose one zodiac sign's domain at character creation. Resonant Fortune on Active Resonances in that domain until you complete the full line or the attunement fades (3 months from last walking). You can renew it by walking again. <strong>Equipment:</strong> Cartographer's tools, a personal walking map of Ceque Lines walked so far (added to during play), sturdy traveling boots, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Arcana, Survival. <strong>Tool or language:</strong> Cartographer's tools · Ceque notation (partial — functional for recording walks). <strong>Feature — Grid Sense (Practiced):</strong> You can feel the presence of Ceque Line nodes within 300 ft — a faint warmth that intensifies near active nodes. You know whether a node is dormant, active, or reactivating with the wrong energy. You have walked at least one partial Ceque Line and carry its temporary attunement — choose one zodiac sign's domain at character creation. Advantage on ability checks in that domain until you complete the full line or the attunement fades (3 months from last walking). You can renew it by walking again. <strong>Equipment:</strong> Cartographer's tools, a personal walking map of Ceque Lines walked so far (added to during play), sturdy traveling boots, 10 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Marked · 5 Origins</div>
+  <div class="sec">Marked · 5 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -930,7 +930,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Nature, Survival. <strong>Tool or language:</strong> Herbalist's supplies · Nature Tongue (recognized intent with your Beast's zodiac sign creatures). <strong>Feature — Beast Mark:</strong> You already qualify for the Zodiac Attunement Feat prerequisite — the witness counts. Additionally: the Beast of your sign does not aggress toward you by default. It will look again before deciding to act — one Pulse of non-aggressive status before any encounter with your sign's Beast begins. Accord-Walkers who take this Origin begin with one Beast Resonance pool at 5 points immediately. <strong>Equipment:</strong> A physical token of the encounter (Game Master determines based on which Beast), traveler's clothes, a journal entry describing the encounter written at character creation, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Nature, Survival. <strong>Tool or language:</strong> Herbalist's supplies · Nature Tongue (recognized intent with your Beast's zodiac sign creatures). <strong>Feature — Beast Mark:</strong> You already qualify for the Zodiac Attunement Feat prerequisite — the witness counts. Additionally: the Beast of your sign does not aggress toward you by default. It will look again before deciding to act — one round of non-aggressive status before any encounter with your sign's Beast begins. Accord-Walkers who take this background begin with one Beast Resonance pool at 5 points immediately. <strong>Equipment:</strong> A physical token of the encounter (Game Master determines based on which Beast), traveler's clothes, a journal entry describing the encounter written at character creation, 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -941,7 +941,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Religion (Orisha tradition), Insight. <strong>Tool or language:</strong> Musical instrument · Yoruba-derived Ashé liturgical language. <strong>Feature — Orisha's Eye:</strong> Once per Deep Attunement, your patron Orisha may communicate during a dream or crisis moment — the Game Master delivers one piece of accurate, relevant information from the Orisha's divine perspective. The communication is non-verbal (symbolic, sensory, emotional) and requires interpretation. Additionally: Resonant Fortune on Insight Active Resonances when attempting to understand someone's emotional truth. <strong>Equipment:</strong> A portable shrine to your patron Orisha, an Orisha-themed personal item (specific color garment, bead string, carved item — varies by Orisha), 15 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Religion (Orisha tradition), Insight. <strong>Tool or language:</strong> Musical instrument · Yoruba-derived Ashé liturgical language. <strong>Feature — Orisha's Eye:</strong> Once per Long Rest, your patron Orisha may communicate during a dream or crisis moment — the Game Master delivers one piece of accurate, relevant information from the Orisha's divine perspective. The communication is non-verbal (symbolic, sensory, emotional) and requires interpretation. Additionally: Advantage on Insight checks when attempting to understand someone's emotional truth. <strong>Equipment:</strong> A portable shrine to your patron Orisha, an Orisha-themed personal item (specific color garment, bead string, carved item — varies by Orisha), 15 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -952,7 +952,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> History (Precursor civilization), Aetheric Lore. <strong>Tool or language:</strong> Cartographer's tools · Ceque notation (partially deciphered by modern scholars). <strong>Feature — Grid Resonance (Innate):</strong> You always know when within 1 mile of an active or reactivating Ceque Line node — a physical pressure in the chest that intensifies closer to the node. You cannot be fooled by false nodes or illusions. Additionally: when walking a Ceque Line (see Mechanics Codex), all effects accumulate twice as fast — 1 Node gives the 3-Node effect; 3 Nodes give the Half-Line effect. The grid recognizes you as a calibrated instrument. <strong>Equipment:</strong> Cartographer's tools, a partially completed Ceque Line map started at character creation and added to during play, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> History (Precursor civilization), Arcana. <strong>Tool or language:</strong> Cartographer's tools · Ceque notation (partially deciphered by modern scholars). <strong>Feature — Grid Resonance (Innate):</strong> You always know when within 1 mile of an active or reactivating Ceque Line node — a physical pressure in the chest that intensifies closer to the node. You cannot be fooled by false nodes or illusions. Additionally: when walking a Ceque Line (see Mechanics Codex), all effects accumulate twice as fast — 1 Node gives the 3-Node effect; 3 Nodes give the Half-Line effect. The grid recognizes you as a calibrated instrument. <strong>Equipment:</strong> Cartographer's tools, a partially completed Ceque Line map started at character creation and added to during play, 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -963,7 +963,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Insight, Perception. <strong>Tool or language:</strong> Healer's kit (you've needed it) · One language of your choice. <strong>Feature — Hollow Resonance:</strong> Your exposure left a faint Void-frequency in your Aetheric field. You can sense Lead-Scale Corruption at Tempered stage or higher within 30 ft without a roll — it feels like static at the edge of your awareness. Void-Husks do not automatically attack you — they process your frequency as adjacent to the Coil's before deciding you're not, giving approximately one Pulse of non-hostile time. Additionally: Resonant Fortune on Warding Resonances against Void-Touched Exposure accumulation — you've been there before. <strong>Equipment:</strong> Healer's kit, dark travelling clothes, a Weep-Stone (1 charge, kept close — old habit), 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Insight, Perception. <strong>Tool or language:</strong> Healer's kit (you've needed it) · One language of your choice. <strong>Feature — Hollow Resonance:</strong> Your exposure left a faint Void-frequency in your Aetheric field. You can sense Lead-Scale Corruption at Tempered stage or higher within 30 ft without a roll — it feels like static at the edge of your awareness. Void-Husks do not automatically attack you — they process your frequency as adjacent to the Coil's before deciding you're not, giving approximately one round of non-hostile time. Additionally: Advantage on saving throws against Void-Touched Exposure accumulation — you've been there before. <strong>Equipment:</strong> Healer's kit, dark travelling clothes, a Weep-Stone (1 charge, kept close — old habit), 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -974,11 +974,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Aetheric Lore, Insight. <strong>Tool or language:</strong> Calligrapher's supplies · Partial literacy in Precursor script (simple inscriptions, not complex documents). <strong>Feature — Dream Archive:</strong> Once per week during sleep, you receive a dream from the Precursor era — not a chosen memory, but what the collective unconscious of a dead civilization considers important for you to know right now. The Game Master delivers one accurate historical fact about the Kallos era or the global grid. The fact is always relevant to your current situation, though the relevance may not be immediately obvious. This cannot be triggered deliberately — it comes when it comes. <strong>Equipment:</strong> A dream journal (extensive, partially in your own notation and partially in partial Precursor script you don't fully understand), calligrapher's supplies, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Arcana, Insight. <strong>Tool or language:</strong> Calligrapher's supplies · Partial literacy in Precursor script (simple inscriptions, not complex documents). <strong>Feature — Dream Archive:</strong> Once per week during sleep, you receive a dream from the Precursor era — not a chosen memory, but what the collective unconscious of a dead civilization considers important for you to know right now. The Game Master delivers one accurate historical fact about the Kallos era or the global grid. The fact is always relevant to your current situation, though the relevance may not be immediately obvious. This cannot be triggered deliberately — it comes when it comes. <strong>Equipment:</strong> A dream journal (extensive, partially in your own notation and partially in partial Precursor script you don't fully understand), calligrapher's supplies, 10 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Martial · 1 Origin</div>
+  <div class="sec">Martial · 1 background</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -988,11 +988,11 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Athletics, Intimidation. <strong>Tool or language:</strong> Gaming set (Dragon's Eye), Land vehicles · the drill-cant of your regiment. <strong>Feature — Veteran's Bearing:</strong> You served under arms — a Duchy regular, a city-state guard, or a Solar Guard auxiliary — and it still shows. You recognise insignia, units, and chains of command on sight, and you can invoke your former rank at any Duchy garrison or watch-house to find food, shelter, and a sympathetic ear. Once per Brief Attunement, as part of your Act, you may steady an ally who can see and hear you: they gain Resonant Fortune on their next Warding Resonance against fear or against being moved. <strong>Equipment:</strong> A uniform with the insignia of your rank, a belt knife, a deck of Dragon's Eye cards, a trophy from a battle you'd rather forget, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Athletics, Intimidation. <strong>Tool or language:</strong> Gaming set (Dragon's Eye), Land vehicles · the drill-cant of your regiment. <strong>Feature — Veteran's Bearing:</strong> You served under arms — a Duchy regular, a city-state guard, or a Solar Guard auxiliary — and it still shows. You recognise insignia, units, and chains of command on sight, and you can invoke your former rank at any Duchy garrison or watch-house to find food, shelter, and a sympathetic ear. Once per Short Rest, as part of your action, you may steady an ally who can see and hear you: they gain Advantage on their next saving throw against fear or against being moved. <strong>Equipment:</strong> A uniform with the insignia of your rank, a belt knife, a deck of Dragon's Eye cards, a trophy from a battle you'd rather forget, 10 Gold Marks.</div>
     </div>
   </div>
 </div>
-  <div class="sec">Folk · 3 Origins</div>
+  <div class="sec">Folk · 3 backgrounds</div>
 <div class="origin-grid">
   <div class="origin" onclick="this.classList.toggle('open')">
     <div class="origin-head">
@@ -1002,7 +1002,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Animal Handling, Survival. <strong>Tool or language:</strong> One set of artisan's tools (your family trade), Land vehicles. <strong>Feature — One of Our Own:</strong> You came from nowhere in particular and did one thing people remember. Among common folk you are always welcome — a free meal, a floor to sleep on, and neighbours who will shelter you from anyone but the law — and they share rumours and local knowledge freely. Once per session, when you take a real risk in plain defence of ordinary people, you gain Resonant Fortune on that roll, and word of the deed travels ahead of you. <strong>Equipment:</strong> A set of artisan's tools from your family trade, a sturdy work-tool, a token from home, common clothes, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Animal Handling, Survival. <strong>Tool or language:</strong> One set of artisan's tools (your family trade), Land vehicles. <strong>Feature — One of Our Own:</strong> You came from nowhere in particular and did one thing people remember. Among common folk you are always welcome — a free meal, a floor to sleep on, and neighbours who will shelter you from anyone but the law — and they share rumours and local knowledge freely. Once per session, when you take a real risk in plain defence of ordinary people, you gain Advantage on that roll, and word of the deed travels ahead of you. <strong>Equipment:</strong> A set of artisan's tools from your family trade, a sturdy work-tool, a token from home, common clothes, 10 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -1013,7 +1013,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Performance, Persuasion. <strong>Tool or language:</strong> One musical instrument · one additional language picked up on the road. <strong>Feature — Keeper of Tales:</strong> You earn your way with song and story, and you're remembered fondly wherever people gather — always a welcome and a way to make coin. Your repertoire is vast: once per Deep Attunement you may dig a relevant tale, song, or rumour out of memory about a place, person, or Legendary Beast you're dealing with, and the Game Master tells you one true and useful thing it contains. <strong>Equipment:</strong> A musical instrument, a performer's costume, a favour or letter from an admirer, common clothes, 12 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Performance, Persuasion. <strong>Tool or language:</strong> One musical instrument · one additional language picked up on the road. <strong>Feature — Keeper of Tales:</strong> You earn your way with song and story, and you're remembered fondly wherever people gather — always a welcome and a way to make coin. Your repertoire is vast: once per Long Rest you may dig a relevant tale, song, or rumour out of memory about a place, person, or Legendary Beast you're dealing with, and the Game Master tells you one true and useful thing it contains. <strong>Equipment:</strong> A musical instrument, a performer's costume, a favour or letter from an admirer, common clothes, 12 Gold Marks.</div>
     </div>
   </div>
   <div class="origin" onclick="this.classList.toggle('open')">
@@ -1024,18 +1024,18 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="origin-body">
-      <div class="ob-val"><strong>Disciplines:</strong> Medicine, Nature. <strong>Tool or language:</strong> Herbalism kit, Healer's kit · one regional language. <strong>Feature — The Old Remedies:</strong> You heal the way the villages do, without Weaving. You can stabilise a dying creature with a touch and no roll, and during a Brief Attunement you may tend one ally so they recover an extra Vitality Die's worth of healing. You identify common ailments, poisons, and medicinal plants on sight, and with an hour and foraged materials you can brew a simple remedy — an antitoxin, a fever-draught, or a salve. <strong>Equipment:</strong> A healer's kit, an herbalism kit, a well-worn book of remedies in the margins, common clothes, 10 Gold Marks.</div>
+      <div class="ob-val"><strong>Skills:</strong> Medicine, Nature. <strong>Tool or language:</strong> Herbalism kit, Healer's kit · one regional language. <strong>Feature — The Old Remedies:</strong> You heal the way the villages do, without spellcasting. You can stabilise a dying creature with a touch and no roll, and during a Short Rest you may tend one ally so they recover an extra Hit Die's worth of healing. You identify common ailments, poisons, and medicinal plants on sight, and with an hour and foraged materials you can brew a simple remedy — an antitoxin, a fever-draught, or a salve. <strong>Equipment:</strong> A healer's kit, an herbalism kit, a well-worn book of remedies in the margins, common clothes, 10 Gold Marks.</div>
     </div>
   </div>
 </div>
   <div class="note">
-    <div class="note-title">GM-Assigned Origin</div>
-    <div class="note-text">Some Origins are not chosen by the player but assigned by the Game Master, reflecting a cosmic fact tied to your Fate Number. If one applies to you, your Game Master establishes it with you privately at Session Zero.</div>
+    <div class="note-title">GM-Assigned background</div>
+    <div class="note-text">Some backgrounds are not chosen by the player but assigned by the Game Master, reflecting a cosmic fact tied to your Fate Number. If one applies to you, your Game Master establishes it with you privately at Session Zero.</div>
   </div>
 <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(5,document.querySelectorAll('.step-btn')[4])">← Step V</button>
     <div class="nav-spacer"></div>
-    <button class="nav-btn-action nav-next" onclick="show(7,document.querySelectorAll('.step-btn')[6])">Depth 1 — Step VII →</button>
+    <button class="nav-btn-action nav-next" onclick="show(7,document.querySelectorAll('.step-btn')[6])">Level 1 — Step VII →</button>
   </div>
 </div>
 </div>
@@ -1052,54 +1052,54 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-num" style="color:var(--step7);border-color:rgba(96,128,200,0.3);background:rgba(96,128,200,0.06)">Step VII</span>
       <span class="step-badge-tag">What You Have Now</span>
     </div>
-    <h2 class="step-title" style="color:var(--step7)">Resonance Depth 1</h2>
+    <h2 class="step-title" style="color:var(--step7)">Level 1</h2>
     <p class="step-desc">Everything your character begins with — the full starting package before any advancement.</p>
   </div>
 
   <div class="mbox">
-    <div class="mbox-label">At Resonance Depth 1, every character has</div>
+    <div class="mbox-label">At level 1, every character has</div>
     <div class="mbox-title">The Starting Package</div>
     <div class="mbox-text">
-      <strong>From Kindred:</strong> All Kindred Traits (passive and active). Kindred Attribute increases applied to your base scores. Your Vitality Die type.<br><br>
-      <strong>From Path:</strong> All Depth 1 Path Features. Your Path's primary resource system (Tapas Points, Wrath State uses, Ashé Vessel, etc.). Your Path's Vitality Die (use the higher of Kindred or Path die).<br><br>
-      <strong>From Attributes:</strong> All six Resonance Attribute modifiers. Guard Rating. Starting Vitality (roll Vitality Die + Endurance modifier; minimum 1). Mastery Bonus (+2). Ambient Attunement.<br><br>
-      <strong>From Origin:</strong> Two Mastered Disciplines. One tool or language. Origin Ability.<br><br>
+      <strong>From Kindred:</strong> All Kindred Traits (passive and active). Kindred ability increases applied to your base scores. Your Hit Die type.<br><br>
+      <strong>From class:</strong> All level 1 class Features. Your class's primary resource system (Tapas Points, Wrath State uses, Ashé Vessel, etc.). Your class's Hit Die (use the higher of Kindred or class die).<br><br>
+      <strong>From abilities:</strong> All six ability modifiers. Armor Class. Starting hit points (roll Hit Die + Constitution modifier; minimum 1). Proficiency Bonus (+2). Passive Perception.<br><br>
+      <strong>From background:</strong> Two proficient skills. One tool or language. Background Ability.<br><br>
       <strong>From Fate:</strong> Fate's Mate Number. Primal Essence. Zodiac Sign. Kindred-Zodiac Resonance ability.<br><br>
-      <strong>Disciplines:</strong> Your Path may grant additional Mastered Disciplines at Depth 1 (Rāśi-Siddha, Comet-Magus, Solar Guard all grant Path-specific Discipline Mastery at Depth 1). Check your Path.<br><br>
-      <strong>Zodiac Attunement:</strong> Not yet available — this requires encountering your sign's Legendary Beast and occurs at Depth 4. <em>Exception: Gear-Forged receive it at Depth 1.</em>
+      <strong>Skills:</strong> Solar Guard, Comet-Magus, Rāśi-Siddha and Zodiac Priest each pick two extra skills from their class list at level 1, on top of the two from your background (the Accord-Maker already does). Resonance Seeker, Stellar Cartographer, Geode-Pilot and Scion-Pledged know two 1st-level spells at level 1; the Scion-Pledged also always has Patron's Mark. Ready-Made Heroes keep their listed skills.<br><br>
+      <strong>Zodiac Attunement:</strong> Not yet available — this requires encountering your sign's Legendary Beast and occurs at level 4. <em>Exception: Gear-Forged receive it at level 1.</em>
     </div>
   </div>
 
-  <div class="sec">Mastered Disciplines — Full List</div>
+  <div class="sec">Proficient skills — Full List</div>
   <div class="two-col">
     <div class="info">
-      <div class="info-label">Forcefulness Disciplines</div>
+      <div class="info-label">Strength skills</div>
       <div class="info-text"><strong>Athletics</strong> — climbing, swimming, jumping, physical feats<br><strong>Intimidation</strong> — threatening presence and forceful demands</div>
     </div>
     <div class="info">
-      <div class="info-label">Swiftness Disciplines</div>
+      <div class="info-label">Dexterity skills</div>
       <div class="info-text"><strong>Acrobatics</strong> — balance, tumbling, agile movement<br><strong>Sleight of Hand</strong> — picking pockets, prestidigitation<br><strong>Stealth</strong> — moving unseen and unheard</div>
     </div>
     <div class="info">
-      <div class="info-label">Attunement Disciplines</div>
+      <div class="info-label">Wisdom skills</div>
       <div class="info-text"><strong>Animal Handling</strong> — calming, directing creatures<br><strong>Insight</strong> — reading people, sensing true intent<br><strong>Medicine</strong> — diagnosing, stabilizing, treating<br><strong>Perception</strong> — noticing, detecting, observing<br><strong>Survival</strong> — tracking, foraging, navigating wilds</div>
     </div>
     <div class="info">
-      <div class="info-label">Acuity Disciplines</div>
-      <div class="info-text"><strong>Aetheric Lore</strong> — magic, zodiac, cosmic systems<br><strong>History</strong> — events, institutions, notable figures<br><strong>Investigation</strong> — searching, deducing, evidence-reading<br><strong>Nature</strong> — plants, animals, terrain, weather</div>
+      <div class="info-label">Intelligence skills</div>
+      <div class="info-text"><strong>Arcana</strong> — magic, zodiac, cosmic systems<br><strong>History</strong> — events, institutions, notable figures<br><strong>Investigation</strong> — searching, deducing, evidence-reading<br><strong>Nature</strong> — plants, animals, terrain, weather</div>
     </div>
     <div class="info">
-      <div class="info-label">Resonance Disciplines</div>
+      <div class="info-label">Charisma skills</div>
       <div class="info-text"><strong>Deception</strong> — lying, misdirecting, misleading<br><strong>Performance</strong> — entertaining, inspiring, captivating<br><strong>Persuasion</strong> — convincing, negotiating, charming</div>
     </div>
     <div class="info">
-      <div class="info-label">Endurance Disciplines</div>
-      <div class="info-text">Endurance has no Discipline list — it expresses through <strong>Vitality maximum</strong> and <strong>Warding Resonances</strong> against physical harm, poison, and disease.</div>
+      <div class="info-label">Constitution skills</div>
+      <div class="info-text">Constitution has no skill list — it expresses through <strong>Hit point maximum</strong> and <strong>Saving throws</strong> against physical harm, poison, and disease.</div>
     </div>
   </div>
 
   <div class="sec">The Calling Decision</div>
-  <p class="lore">Your Calling — the specific direction within your Path — is chosen at <strong>Depth 3</strong>, not Depth 1. This is intentional. The first two Depths of play are the character discovering which aspect of their Path resonates most deeply. You should know your options now (they're listed in the Path document), but the choice itself happens through play.</p>
+  <p class="lore">Your Calling — the specific direction within your class — is chosen at <strong>Level 3</strong>, not level 1. This is intentional. The first two levels of play are the character discovering which aspect of their class resonates most deeply. You should know your options now (they're listed in the class document), but the choice itself happens through play.</p>
 
   <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(6,document.querySelectorAll('.step-btn')[5])">← Step VI</button>
@@ -1120,27 +1120,27 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       <span class="step-badge-tag">What You Carry</span>
     </div>
     <h2 class="step-title" style="color:var(--step8)">Starting Equipment</h2>
-    <p class="step-desc">What your character begins with — shaped by both their Path and their Origin.</p>
+    <p class="step-desc">What your character begins with — shaped by both their class and their background.</p>
   </div>
 
-  <p class="lore">Choose one of your Path's starting packages, then take the equipment listed for your Origin category. You may also take the <strong>starting Gold Marks option</strong> instead of your Path's package if you prefer to purchase equipment directly.</p>
+  <p class="lore">Choose one of your class's starting packages, then take the equipment listed for your background category. You may also take the <strong>starting Gold Marks option</strong> instead of your class's package if you prefer to purchase equipment directly.</p>
 
   <div class="sec">Starting Gold Marks Option</div>
   <div class="two-col">
     <div class="info">
       <div class="info-label">Instead of a Package</div>
-      <div class="info-text">Take starting Gold Marks and purchase equipment from the equipment lists. Gold Mark amounts by Path type: <strong>Warrior Paths</strong> (Primal Jarl, Solar Guard, Oathed Vanguard, Void-Hunter): 5d4 × 10 Gold Marks. <strong>Skilled Paths</strong> (Fate-Breaker, Resonance Seeker): 4d4 × 10 Gold Marks. <strong>Weaving Paths</strong> (Comet-Magus, Star-Born, Zodiac Priest): 4d4 × 10 Gold Marks. <strong>Unique Paths</strong> (Stellar Cartographer, Ashé-Medium, Coil-Stalker, Geode-Pilot, Rāśi-Siddha): 3d4 × 10 Gold Marks. <strong>Nature Paths</strong> (Primal Accord): 4d4 × 10 Gold Marks. <strong>Craft Paths</strong> (Accord-Maker): 4d4 × 10 Gold Marks. <strong>Fade-Guardian:</strong> 5d4 × 10 Gold Marks. <strong>Scion-Pledged:</strong> 4d4 × 10 Gold Marks.</div>
+      <div class="info-text">Take starting Gold Marks and purchase equipment from the equipment lists. Gold Mark amounts by class type: <strong>Warrior classes</strong> (Primal Jarl, Solar Guard, Oathed Vanguard, Void-Hunter): 5d4 × 10 Gold Marks. <strong>Skilled classes</strong> (Fate-Breaker, Resonance Seeker): 4d4 × 10 Gold Marks. <strong>Spellcasting classes</strong> (Comet-Magus, Star-Born, Zodiac Priest): 4d4 × 10 Gold Marks. <strong>Unique classes</strong> (Stellar Cartographer, Ashé-Medium, Coil-Stalker, Geode-Pilot, Rāśi-Siddha): 3d4 × 10 Gold Marks. <strong>Nature classes</strong> (Primal Accord): 4d4 × 10 Gold Marks. <strong>Craft classes</strong> (Accord-Maker): 4d4 × 10 Gold Marks. <strong>Fade-Guardian:</strong> 5d4 × 10 Gold Marks. <strong>Scion-Pledged:</strong> 4d4 × 10 Gold Marks.</div>
     </div>
     <div class="info">
-      <div class="info-label">Origin Equipment Bonus</div>
-      <div class="info-text">Every character adds one Origin-specific item regardless of package: <strong>Scholarly:</strong> A reference tome and writing materials. <strong>Merchant:</strong> A trading license and 10 extra Gold Marks. <strong>Shadow:</strong> A set of dark, unremarkable clothing and a fake identity document. <strong>Wanderer:</strong> A detailed map of one region and a reliable compass. <strong>Marked:</strong> A protective talisman (no mechanical benefit — personal significance only).</div>
+      <div class="info-label">Background Equipment Bonus</div>
+      <div class="info-text">Every character adds one background-specific item regardless of package: <strong>Scholarly:</strong> A reference tome and writing materials. <strong>Merchant:</strong> A trading license and 10 extra Gold Marks. <strong>Shadow:</strong> A set of dark, unremarkable clothing and a fake identity document. <strong>Wanderer:</strong> A detailed map of one region and a reliable compass. <strong>Marked:</strong> A protective talisman (no mechanical benefit — personal significance only). <strong>Martial:</strong> Discharge papers or a service token, and a whetstone. <strong>Folk:</strong> A keepsake from home and a week of trail rations.</div>
     </div>
   </div>
 
-  <div class="sec">Equipment Packages by Path</div>
+  <div class="sec">Equipment Packages by class</div>
   <div class="decision-grid">
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Warrior Path Package</div><span class="dcard-tag">Primal Jarl · Solar Guard · Oathed Vanguard · Void-Hunter</span></div>
+      <div class="dcard-head"><div class="dcard-name">Warrior class Package</div><span class="dcard-tag">Primal Jarl · Solar Guard · Oathed Vanguard · Void-Hunter</span></div>
       <div class="dcard-body">
         <strong>Package A (front-line):</strong> Chain mail or scale mail, a martial weapon of choice, a shield, 5 javelins, an adventurer's pack (bedroll, mess kit, tinderbox, 10 torches, 10 days' rations, waterskin, 50 ft hempen rope).<br><br>
         <strong>Package B (mobile):</strong> Leather armor, two martial weapons, a light crossbow with 20 bolts, an adventurer's pack.<br><br>
@@ -1148,23 +1148,23 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
       </div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Weaving Path Package</div><span class="dcard-tag">Comet-Magus · Star-Born · Zodiac Priest · Stellar Cartographer · Ashé-Medium</span></div>
+      <div class="dcard-head"><div class="dcard-name">Spellcasting class Package</div><span class="dcard-tag">Comet-Magus · Star-Born · Zodiac Priest · Stellar Cartographer · Ashé-Medium</span></div>
       <div class="dcard-body">
-        <strong>Package A (scholar):</strong> A quarterstaff, a component pouch, an explorer's pack, a Formulation Ledger (Comet-Magus) or ritual journal (other Paths), a set of robes in your house colors (Kallos-Sworn) or plain traveling clothes (others).<br><br>
+        <strong>Package A (scholar):</strong> A quarterstaff, a component pouch, an explorer's pack, a Formulation Ledger (Comet-Magus) or ritual journal (other classes), a set of robes in your house colors (Kallos-Sworn) or plain traveling clothes (others).<br><br>
         <strong>Package B (traveler):</strong> A dagger, an arcane focus (zodiac-aspected crystal or carved wooden focus), a diplomat's pack, a letter of introduction from a relevant institution (Argent Spire, a Scattered Temple, the Ifá tradition).<br><br>
         <strong>Ashé-Medium specific addition:</strong> A ritual bundle (materials for Orisha Invocation — specific to your patron Orisha, assembled with a priest's guidance).
       </div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Skilled Path Package</div><span class="dcard-tag">Fate-Breaker · Resonance Seeker · Rāśi-Siddha</span></div>
+      <div class="dcard-head"><div class="dcard-name">Skilled class Package</div><span class="dcard-tag">Fate-Breaker · Resonance Seeker · Rāśi-Siddha</span></div>
       <div class="dcard-body">
-        <strong>Package A (performer/operative):</strong> A rapier or shortsword, a light crossbow with 20 bolts, leather armor, a musical instrument or thieves' tools (based on Path and Calling direction), an entertainer's pack or burglar's pack.<br><br>
+        <strong>Package A (performer/operative):</strong> A rapier or shortsword, a light crossbow with 20 bolts, leather armor, a musical instrument or thieves' tools (based on class and Calling direction), an entertainer's pack or burglar's pack.<br><br>
         <strong>Package B (wandering):</strong> Two daggers, leather armor, a lute or deck of fortune-telling cards (narrative item), a diplomat's pack.<br><br>
         <strong>Rāśi-Siddha specific:</strong> No weapon required — unarmed strikes are your weapon. Replace weapon with: a meditation mat, a set of prayer beads (Tapas Point tracking aid), and your Temple's traveler's robe.
       </div>
     </div>
     <div class="dcard" onclick="this.classList.toggle('open')">
-      <div class="dcard-head"><div class="dcard-name">Unique Path Packages</div><span class="dcard-tag">Coil-Stalker · Geode-Pilot · Scion-Pledged · Fade-Guardian</span></div>
+      <div class="dcard-head"><div class="dcard-name">Unique class Packages</div><span class="dcard-tag">Coil-Stalker · Geode-Pilot · Scion-Pledged · Fade-Guardian</span></div>
       <div class="dcard-body">
         <strong>Coil-Stalker:</strong> Dark leather armor, two shortswords, a vial of Siderium Quartz (2 charges — the only thing keeping your gauge in check), a burglar's pack, and a dossier on your current target.<br><br>
         <strong>Geode-Pilot:</strong> Your Resonant Frame (already bonded — it is you), artisan's tools (for Frame maintenance), a navigator's pack, and a letter of introduction from the Jade Empire or the Grand Prime Forgeman (your choice).<br><br>
@@ -1175,7 +1175,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
 
     <div class="mbox">
-    <div class="mbox-label">Primal Accord Path Package</div>
+    <div class="mbox-label">Primal Accord class Package</div>
     <div class="info-label">Accord-Walker · All Callings</div>
       <p class="lore"><strong>Package A (grove-tender / ocean-walker):</strong> Leather armor or hide armor, a druidic focus (zodiac-aspected carved wooden staff or beast-talisman), an explorer's pack, a healer's kit (10 uses), a herbalism kit, a Beast-Resonance Journal (blank — for recording Legendary Beast observations during play).</div>
       <p class="lore"><strong>Package B (storm-caller / void-walker):</strong> Leather armor, a quarterstaff, a druidic focus, a diplomat's pack, a collection of natural materials from three different ecosystems (the Game Master determines significance of each).</div>
@@ -1183,7 +1183,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
 
   <div class="mbox">
-    <div class="mbox-label">Accord-Maker Path Package</div>
+    <div class="mbox-label">Accord-Maker class Package</div>
     <div class="info-label">Accord-Maker · All Callings</div>
       <p class="lore"><strong>Package A (Alchemist / Architect):</strong> Leather armor, a dagger, an alchemist's kit, a set of artisan's tools (smith's or tinker's by Calling direction), an explorer's pack, an Infusion Ledger (blank), and one starting Tier I Blueprint (mechanical trap or alchemical device — determined with the Game Master at Session Zero).</div>
       <p class="lore"><strong>Package B (Armorer / Siege Engineer):</strong> Scale mail (self-modified — includes one built-in Infusion agreed with the Game Master at Session Zero), a hand crossbow with 20 bolts, a medium shield, armorer's tools, an explorer's pack, an Infusion Ledger.</div>
@@ -1193,7 +1193,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
 <div class="nav-buttons">
     <button class="nav-btn-action nav-prev" onclick="show(7,document.querySelectorAll('.step-btn')[6])">← Step VII</button>
     <div class="nav-spacer"></div>
-    <button class="nav-btn-action nav-next" onclick="show(9,document.querySelectorAll('.step-btn')[8])">The Thread — Step IX →</button>
+    <button class="nav-btn-action nav-next" onclick="show(9,document.querySelectorAll('.step-btn')[8])">The spell slot — Step IX →</button>
   </div>
 </div>
 </div>
@@ -1206,30 +1206,30 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   <div class="step-header">
     <div class="step-badge">
       <span class="step-badge-num" style="color:var(--step9);border-color:rgba(168,112,64,0.3);background:rgba(168,112,64,0.06)">Step IX</span>
-      <span class="step-badge-tag">The Final Weaving</span>
+      <span class="step-badge-tag">The Final spellcasting</span>
     </div>
     <h2 class="step-title" style="color:var(--step9)">Your Thread in the Loom</h2>
     <p class="step-desc">The last step — pulling everything together into a person rather than a stat block.</p>
   </div>
 
-  <p class="lore">The Loom has woven your cosmic position — your Kindred, your sign, your Fate Number, your Essence. Your Path has named the road. Your Origin has given you a past. What remains is the person at the intersection of all of these.</p>
+  <p class="lore">The Loom has woven your cosmic position — your Kindred, your sign, your Fate Number, your Essence. Your class has named the road. Your background has given you a past. What remains is the person at the intersection of all of these.</p>
 
   <div class="sec">Final Checklist</div>
   <div class="checklist">
     <div class="checklist-title">Character Creation — Completion Checklist</div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Concept:</strong> Three questions answered — want, loss, and Loom's design on you</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Kindred:</strong> Chosen, traits recorded, Vitality Die noted</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Path:</strong> Chosen, Depth 1 features recorded, Calling options reviewed</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Attributes:</strong> Six scores generated (4d6 drop lowest × 6), swap applied, Kindred bonuses added, modifiers calculated</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Derived stats:</strong> Vitality maximum, Guard Rating, Mastery Bonus (+2), Ambient Attunement calculated</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Kindred:</strong> Chosen, traits recorded, Hit Die noted</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Class:</strong> Chosen, level 1 features recorded, Calling options reviewed</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Abilities:</strong> Six scores generated (4d6 drop lowest × 6), swap applied, Kindred bonuses added, modifiers calculated</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Derived stats:</strong> hit point maximum, Armor Class, Proficiency Bonus (+2), passive Perception calculated</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Fate's Mate Number:</strong> 1d100 rolled and recorded</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Primal Essence:</strong> 1d6 rolled — Alpha (1), Beta (2–5), or Omega (6)</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Zodiac Sign:</strong> Chosen or determined by Fate Number</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Kindred-Zodiac Resonance:</strong> Bonus ability established with the Game Master at Session Zero — 240 combinations across twenty Kindreds and twelve signs; the Game Master improvises based on the thematic intersection of your Kindred's Aetheric nature and your sign's domain. No master table exists; this is a Session Zero conversation.</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Origin:</strong> Chosen, two Disciplines Mastered, tool or language recorded, Origin Ability recorded</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Background:</strong> Chosen, two skills proficient, tool or language recorded, background Ability recorded</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Flavor:</strong> One personality trait, one ideal, one bond, one flaw selected or written</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Equipment:</strong> Starting package selected, Origin equipment bonus added</div></div>
-    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Languages:</strong> All languages recorded (Common + Kindred language + Origin language if applicable)</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Equipment:</strong> Starting package selected, background equipment bonus added</div></div>
+    <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Languages:</strong> All languages recorded (Common + Kindred language + background language if applicable)</div></div>
     <div class="check-item" onclick="this.classList.toggle('done')"><div class="check-box">✓</div><div><strong>Name and appearance:</strong> Something worth saying aloud at the table</div></div>
   </div>
 
@@ -1250,7 +1250,7 @@ body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--void);color
   </div>
 
   <div class="sec">On Fated Bonds with Party Members</div>
-  <p class="lore">After all players have rolled their Fate's Mate Numbers, compare them as a group. Numbers within 5 points of each other form a natural Paired Bond between those characters. The Game Master tracks whether characters acknowledge this or not — an unacknowledged bond still exists; both characters simply haven't named what they've been feeling.</p>
+  <p class="lore">Keep your Fate's Mate Number private: give it to the Game Master, not the table. At Session Zero you share your zodiac sign and Primal Essence with the other players. The Game Master compares the numbers beforehand — numbers within 5 points of each other form a natural Paired Bond — and tells any bonded players privately. The Game Master tracks whether characters acknowledge this or not — an unacknowledged bond still exists; both characters simply haven't named what they've been feeling.</p>
 
 
   <div class="gold-note">

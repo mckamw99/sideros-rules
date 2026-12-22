@@ -588,7 +588,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
       <div class="sheet-world">Sideros / Astrolan</div>
     </div>
     <div class="sheet-header-right">
-      <div class="sheet-header-label">Resonance Depth</div>
+      <div class="sheet-header-label">Level</div>
       <input class="id-line" style="width:60px;text-align:center;font-family:'Cinzel',serif;font-size:22px;font-weight:500;color:#f5edda;border-bottom-color:rgba(245,237,218,0.3)" placeholder="1">
     </div>
   </div>
@@ -604,12 +604,12 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         <span class="sec-label">Identity</span>
         <div class="id-field"><label class="id-label">Name</label><input class="id-line" placeholder="Character name"></div>
         <div class="id-field"><label class="id-label">Kindred</label><input class="id-line" placeholder="Human · Eldren · Wolf-Shifter…"></div>
-        <div class="id-field"><label class="id-label">Path</label><input class="id-line" placeholder="Rāśi-Siddha · Comet-Magus…"></div>
-        <div class="id-field"><label class="id-label">Calling</label><input class="id-line" placeholder="Unlocked at Depth 3"></div>
-        <div class="id-field"><label class="id-label">Origin</label><input class="id-line" placeholder="Conclave Initiate · Caravan-Born…"></div>
+        <div class="id-field"><label class="id-label">Class</label><input class="id-line" placeholder="Rāśi-Siddha · Comet-Magus…"></div>
+        <div class="id-field"><label class="id-label">Calling</label><input class="id-line" placeholder="Unlocked at level 3"></div>
+        <div class="id-field"><label class="id-label">Background</label><input class="id-line" placeholder="Conclave Initiate · Caravan-Born…"></div>
         <div class="half-row">
           <div class="id-field"><label class="id-label">Primal Essence</label><input class="id-line" placeholder="α · β · Ω"></div>
-          <div class="id-field"><label class="id-label">Vitality Die</label><input class="id-line" placeholder="d8 / d10 / d12"></div>
+          <div class="id-field"><label class="id-label">Hit Die</label><input class="id-line" placeholder="d8 / d10 / d12"></div>
         </div>
         <div class="id-field"><label class="id-label">Player</label><input class="id-line" placeholder="Your name"></div>
       </div>
@@ -651,7 +651,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
           <textarea class="pers-area" placeholder="Your unique Kindred × Sign combination ability…" style="min-height:40px"></textarea>
           <div style="display:flex;align-items:center;gap:6px;margin-top:6px;padding-top:5px;border-top:1px solid var(--rule)">
             <div class="att-check-box" onclick="this.classList.toggle('active')"></div>
-            <span style="font-family:'Cinzel',serif;font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)">Zodiac Attunement unlocked (Depth 4 / Beast encountered)</span>
+            <span style="font-family:'Cinzel',serif;font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)">Zodiac Attunement unlocked (level 4 / Beast encountered)</span>
           </div>
         </div>
       </div>
@@ -694,10 +694,10 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Resonance Attributes -->
       <div>
-        <span class="sec-label">Resonance Attributes</span>
+        <span class="sec-label">Ability Scores</span>
         <div class="attr-grid">
           <div class="attr-box">
-            <div class="attr-name">Forcefulness</div>
+            <div class="attr-name">Strength</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -706,7 +706,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <div class="attr-replaces">Strength</div>
           </div>
           <div class="attr-box">
-            <div class="attr-name">Swiftness</div>
+            <div class="attr-name">Dexterity</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -715,7 +715,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <div class="attr-replaces">Dexterity</div>
           </div>
           <div class="attr-box">
-            <div class="attr-name">Endurance</div>
+            <div class="attr-name">Constitution</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -724,7 +724,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <div class="attr-replaces">Constitution</div>
           </div>
           <div class="attr-box">
-            <div class="attr-name">Acuity</div>
+            <div class="attr-name">Intelligence</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -733,7 +733,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <div class="attr-replaces">Intelligence</div>
           </div>
           <div class="attr-box">
-            <div class="attr-name">Attunement</div>
+            <div class="attr-name">Wisdom</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -742,7 +742,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <div class="attr-replaces">Wisdom</div>
           </div>
           <div class="attr-box">
-            <div class="attr-name">Resonance</div>
+            <div class="attr-name">Charisma</div>
             <input class="attr-score" placeholder="—">
             <div class="attr-mod-row">
               <span class="attr-mod-label">Mod</span>
@@ -758,19 +758,19 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         <span class="sec-label">Core Statistics</span>
         <div class="core-stats">
           <div class="core-stat">
-            <div class="cs-label">Guard Rating</div>
+            <div class="cs-label">Armor Class</div>
             <input class="cs-val" placeholder="—">
           </div>
           <div class="core-stat">
-            <div class="cs-label">Mastery Bonus</div>
+            <div class="cs-label">Proficiency Bonus</div>
             <input class="cs-val" placeholder="+2">
           </div>
           <div class="core-stat">
-            <div class="cs-label">Pulse Order</div>
+            <div class="cs-label">Initiative</div>
             <input class="cs-val" placeholder="—">
           </div>
           <div class="core-stat">
-            <div class="cs-label">Ambient Attunement</div>
+            <div class="cs-label">Passive Perception</div>
             <input class="cs-val" placeholder="—">
           </div>
         </div>
@@ -778,7 +778,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Vitality -->
       <div>
-        <span class="sec-label">Vitality</span>
+        <span class="sec-label">Hit points</span>
         <div class="vitality-block">
           <div class="vb-row">
             <span class="vb-label">Current</span>
@@ -790,7 +790,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <span class="vb-label">Aetheric Buffer</span>
             <input class="vb-input" placeholder="—">
           </div>
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);margin-bottom:3px">Vitality Dice</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);margin-bottom:3px">Hit Dice</div>
           <div class="vb-row">
             <span class="vb-label">Total</span>
             <input class="vb-input" placeholder="—">
@@ -801,7 +801,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         <!-- Loom Tests -->
         <div class="loom-tests gap-top">
           <div class="lt-block">
-            <span class="lt-label">Loom Test · Successes</span>
+            <span class="lt-label">Death saving throw · Successes</span>
             <div class="lt-circles">
               <div class="lt-circle success" onclick="this.classList.toggle('filled')"></div>
               <div class="lt-circle success" onclick="this.classList.toggle('filled')"></div>
@@ -809,7 +809,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             </div>
           </div>
           <div class="lt-block">
-            <span class="lt-label">Loom Test · Failures</span>
+            <span class="lt-label">Death saving throw · Failures</span>
             <div class="lt-circles">
               <div class="lt-circle failure" onclick="this.classList.toggle('filled')"></div>
               <div class="lt-circle failure" onclick="this.classList.toggle('filled')"></div>
@@ -821,30 +821,30 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Warding Resonances -->
       <div>
-        <span class="sec-label">Warding Resonances</span>
+        <span class="sec-label">Saving throws</span>
         <div class="warding-grid">
           <div class="ward-box">
-            <div class="ward-label">Forcefulness</div>
+            <div class="ward-label">Strength</div>
             <input class="ward-input" placeholder="—">
           </div>
           <div class="ward-box">
-            <div class="ward-label">Swiftness</div>
+            <div class="ward-label">Dexterity</div>
             <input class="ward-input" placeholder="—">
           </div>
           <div class="ward-box">
-            <div class="ward-label">Endurance</div>
+            <div class="ward-label">Constitution</div>
             <input class="ward-input" placeholder="—">
           </div>
           <div class="ward-box">
-            <div class="ward-label">Acuity</div>
+            <div class="ward-label">Intelligence</div>
             <input class="ward-input" placeholder="—">
           </div>
           <div class="ward-box">
-            <div class="ward-label">Attunement</div>
+            <div class="ward-label">Wisdom</div>
             <input class="ward-input" placeholder="—">
           </div>
           <div class="ward-box">
-            <div class="ward-label">Resonance</div>
+            <div class="ward-label">Charisma</div>
             <input class="ward-input" placeholder="—">
           </div>
         </div>
@@ -852,36 +852,36 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Attacks -->
       <div>
-        <span class="sec-label">Strikes & Workings</span>
+        <span class="sec-label">Attacks & spells</span>
         <div class="attack-table">
           <div class="attack-header">
-            <div class="ah-cell">Name / Working</div>
+            <div class="ah-cell">Name / spell</div>
             <div class="ah-cell" style="text-align:center">Strike Res.</div>
             <div class="ah-cell">Damage / Effect</div>
           </div>
           <div id="attack-rows">
             <div class="attack-row">
-              <input class="atk-input" placeholder="Weapon or Working name">
+              <input class="atk-input" placeholder="Weapon or spell name">
               <input class="atk-input" style="text-align:center" placeholder="+0">
               <input class="atk-input" placeholder="1d8 + mod · type">
             </div>
             <div class="attack-row">
-              <input class="atk-input" placeholder="Weapon or Working name">
+              <input class="atk-input" placeholder="Weapon or spell name">
               <input class="atk-input" style="text-align:center" placeholder="+0">
               <input class="atk-input" placeholder="1d8 + mod · type">
             </div>
             <div class="attack-row">
-              <input class="atk-input" placeholder="Weapon or Working name">
+              <input class="atk-input" placeholder="Weapon or spell name">
               <input class="atk-input" style="text-align:center" placeholder="+0">
               <input class="atk-input" placeholder="1d8 + mod · type">
             </div>
             <div class="attack-row">
-              <input class="atk-input" placeholder="Weapon or Working name">
+              <input class="atk-input" placeholder="Weapon or spell name">
               <input class="atk-input" style="text-align:center" placeholder="+0">
               <input class="atk-input" placeholder="1d8 + mod · type">
             </div>
             <div class="attack-row">
-              <input class="atk-input" placeholder="Weapon or Working name">
+              <input class="atk-input" placeholder="Weapon or spell name">
               <input class="atk-input" style="text-align:center" placeholder="+0">
               <input class="atk-input" placeholder="1d8 + mod · type">
             </div>
@@ -893,14 +893,14 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
       <div>
         <span class="sec-label">Conditions</span>
         <div class="cond-grid">
-          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Dread-Struck</span></div>
-          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Soul-Swayed</span></div>
+          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Frightened</span></div>
+          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Charmed</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Corrupted</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Resonance-Shattered</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Resonance-Locked</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Aether-Veiled</span></div>
-          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Loom-Suspended</span></div>
-          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Sight-Severed</span></div>
+          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Unconscious</span></div>
+          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Blinded</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Will-Severed</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Grounded</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Seized</span></div>
@@ -939,10 +939,10 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Disciplines -->
       <div style="flex:1">
-        <span class="sec-label">Disciplines</span>
+        <span class="sec-label">Skills</span>
         <div class="discipline-list">
           <!-- Forcefulness -->
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Forcefulness</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Strength</div>
           <div class="disc-row">
             <div class="disc-check" onclick="toggleDisc(this)"></div>
             <span class="disc-attr"></span>
@@ -956,7 +956,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <input class="disc-bonus" placeholder="—">
           </div>
           <!-- Swiftness -->
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Swiftness</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Dexterity</div>
           <div class="disc-row">
             <div class="disc-check" onclick="toggleDisc(this)"></div>
             <span class="disc-attr"></span>
@@ -976,7 +976,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <input class="disc-bonus" placeholder="—">
           </div>
           <!-- Attunement -->
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Attunement</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Wisdom</div>
           <div class="disc-row">
             <div class="disc-check" onclick="toggleDisc(this)"></div>
             <span class="disc-attr"></span>
@@ -1008,11 +1008,11 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <input class="disc-bonus" placeholder="—">
           </div>
           <!-- Acuity -->
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Acuity</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Intelligence</div>
           <div class="disc-row">
             <div class="disc-check" onclick="toggleDisc(this)"></div>
             <span class="disc-attr"></span>
-            <span class="disc-name">Aetheric Lore</span>
+            <span class="disc-name">Arcana</span>
             <input class="disc-bonus" placeholder="—">
           </div>
           <div class="disc-row">
@@ -1034,7 +1034,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <input class="disc-bonus" placeholder="—">
           </div>
           <!-- Resonance -->
-          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Resonance</div>
+          <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);padding:3px 0 2px;border-bottom:1px solid var(--rule)">Charisma</div>
           <div class="disc-row">
             <div class="disc-check" onclick="toggleDisc(this)"></div>
             <span class="disc-attr"></span>
@@ -1058,7 +1058,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Path Resource -->
       <div>
-        <span class="sec-label">Path Resource</span>
+        <span class="sec-label">Class Resource</span>
         <div class="resource-block">
           <div class="rb-row">
             <span class="rb-label">Type</span>
@@ -1098,7 +1098,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
       <!-- Aetheric Threads -->
       <div>
-        <span class="sec-label">Aetheric Threads</span>
+        <span class="sec-label">Spell slots</span>
         <div class="threads-block">
           <div class="ch-header-row">
             <div class="ch-header-cell">Tier</div>
@@ -1138,11 +1138,11 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         </div>
         <div style="margin-top:5px">
           <div class="rb-row">
-            <span class="rb-label" style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)">Weaving Attribute</span>
+            <span class="rb-label" style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)">Spellcasting ability</span>
             <input class="rb-input" style="font-size:11px" placeholder="Acuity · Attunement · Resonance">
           </div>
           <div class="rb-row" style="margin-top:3px">
-            <span class="rb-label" style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)">Working Threshold</span>
+            <span class="rb-label" style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)">Spell save DC</span>
             <input class="rb-input" style="font-family:'Cinzel',serif;font-size:14px" placeholder="8 + MB + mod">
           </div>
         </div>
@@ -1173,7 +1173,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
             <textarea class="pers-area" placeholder="Languages spoken and written…" style="min-height:20px"></textarea>
           </div>
           <div class="pers-section">
-            <span class="pers-label">Tools Mastered</span>
+            <span class="pers-label">Tools proficient</span>
             <textarea class="pers-area" placeholder="Tool sets…" style="min-height:20px"></textarea>
           </div>
         </div>
@@ -1185,9 +1185,9 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
   <!-- SECOND ROW — Features & Equipment -->
   <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule)">
     <div style="padding:12px;border-right:1px solid var(--rule)">
-      <span class="sec-label">Path Features & Kindred Traits</span>
+      <span class="sec-label">Class Features & Kindred Traits</span>
       <div class="feature-area" style="min-height:160px">
-        <textarea placeholder="Record all Depth 1 features here. Include the feature name, a brief mechanical summary, and any resource costs. You will add more here as you advance.&#10;&#10;Example:&#10;Tapas Points (pool 6) — Satvic: Purification Touch 1 TP / Rajasic: Mantra Strike 1 TP…"></textarea>
+        <textarea placeholder="Record all level 1 features here. Include the feature name, a brief mechanical summary, and any resource costs. You will add more here as you advance.&#10;&#10;Example:&#10;Tapas Points (pool 6) — Satvic: Purification Touch 1 TP / Rajasic: Mantra Strike 1 TP…"></textarea>
       </div>
     </div>
     <div style="padding:12px">
@@ -1206,7 +1206,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
   <!-- THIRD ROW — Notes -->
   <div style="padding:10px 12px;border-top:1px solid var(--rule)">
-    <span class="sec-label">Game Master Notes · Campaign Threads · Connections</span>
+    <span class="sec-label">Game Master Notes · Campaign spell slots · Connections</span>
     <div class="feature-area" style="min-height:60px">
       <textarea placeholder="NPC relationships, quest threads, things the Game Master told you, unresolved bonds, Fated Bond acknowledgment status, your character's known connections to the Ashen Coil or Kallos-Sworn…"></textarea>
     </div>
