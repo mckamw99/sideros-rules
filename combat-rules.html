@@ -134,7 +134,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
     <tr><td>Cast a spell</td><td>Action (or bonus action for some)</td><td>Expend a spell slot and cast a prepared spell. Spell save DC = 8 + Proficiency Bonus + spellcasting ability modifier.</td></tr>
     <tr><td>Dash</td><td>Action</td><td>Gain additional movement equal to your speed this turn. Total movement this turn = Speed × 2.</td></tr>
     <tr><td>Disengage</td><td>Action</td><td>Move this turn without provoking opportunity attacks. Does not prevent opportunity attacks from others' special abilities — only from the base movement trigger.</td></tr>
-    <tr><td>Dodge</td><td>Action</td><td>All attack rolls against you have Disadvantage until your next turn. You have Advantage on Dexterity saving throws. Ends if you are Resonance-Locked or fall prone.</td></tr>
+    <tr><td>Dodge</td><td>Action</td><td>All attack rolls against you have Disadvantage until your next turn. You have Advantage on Dexterity saving throws. Ends if you are Incapacitated or fall Prone.</td></tr>
     <tr><td>Help</td><td>Action</td><td>Grant one ally Advantage on their next ability check or attack roll against one target you can reach or threaten. The benefit is used before your next turn or it is lost.</td></tr>
     <tr><td>Grapple</td><td>Action (part of Strike)</td><td>Make a Strength check contested by the target's Strength or Dexterity check. On success: target is Grappled (speed 0, you can drag them). Ends if you release, are incapacitated, or target breaks free (action, same contested check).</td></tr>
     <tr><td>Shove</td><td>Action (part of Strike)</td><td>Strength check contested by Strength or Dexterity. On success: target pushed 10 ft or knocked prone (your choice). Can only target creatures up to one size larger than you.</td></tr>
@@ -149,7 +149,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 
   <div class="sec">Combat Surge (Solar Guard Feature)</div>
   <div class="rule-block">
-    <div class="rb-text">The Solar Guard's <strong>Combat Surge</strong> grants a second action on their turn, usable twice per Long Rest. This second action can be any action-cost action — another Strike, a spell, a Dash. It cannot be used to take a third action if the first use of Combat Surge grants additional strikes through a class feature that already scales.</div>
+    <div class="rb-text">The Solar Guard's <strong>Combat Surge</strong> grants a second action on their turn, usable twice per Short or Long Rest. This second action can be any action-cost action — another Strike, a spell, a Dash. It cannot be used to take a third action if the first use of Combat Surge grants additional strikes through a class feature that already scales.</div>
   </div>
 </div></div>
 
@@ -157,7 +157,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 <div class="panel" id="panel-strikes"><div class="wrap">
   <div class="sec">How attack rolls Work</div>
   <div class="rule-block">
-    <span class="rb-label">The attack roll Roll</span>
+    <span class="rb-label">The Attack Roll</span>
     <div class="rb-text"><strong>d20 + Proficiency Bonus + ability modifier vs. Target's Armor Class</strong><br><br>
     The ability used depends on the weapon: Strength for most melee weapons; Dexterity for finesse weapons and ranged attacks; Intelligence for spells that deal damage. Class features may specify a different ability (the Rāśi-Siddha uses Wisdom for Mantra attacks; the Shadow-Blade Pact Scion-Pledged uses Charisma).<br><br>
     <strong>Hit:</strong> Roll damage dice + the same attribute modifier. Add any bonuses from class features, Infusions, or conditions.<br>
@@ -185,7 +185,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 
   <div class="sec">Multiple attack rolls</div>
   <div class="rule-block">
-    <div class="rb-text">Some classes grant multiple attack rolls per action (Solar Guard Extra Attack at level 5, Blade-Singer Extra Attack at level 6, etc.). Each attack roll is a separate roll against the target's Armor Class. You can split strikes between multiple targets. You cannot split movement between strikes unless a specific feature grants this.<br><br>
+    <div class="rb-text">Some classes grant multiple attack rolls per action (Solar Guard Extra Attack at level 5, etc.). Each attack roll is a separate roll against the target's Armor Class. You can split strikes between multiple targets. You cannot split movement between strikes unless a specific feature grants this.<br><br>
     <strong>Two-Weapon Fighting:</strong> If wielding two light weapons, you may make one additional attack with your off-hand weapon as a bonus action (not an action). Add no ability modifier to off-hand damage unless a feature specifically grants this.</div>
   </div>
 </div></div>
@@ -210,7 +210,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
   <div class="sec">Opportunity attacks (Opportunity Attacks)</div>
   <div class="rule-block">
     <div class="rb-text">When a creature within your reach moves out of your reach without Disengaging, you may use your <strong>Reaction</strong> to make one attack against them. This uses your one reaction for the round. The strike occurs the moment the movement begins.<br><br>
-    <strong>Triggers for opportunity attacks:</strong> Moving out of reach (standard). Some class features and Kindred traits add additional opportunity attack triggers — the Warden's Hold the Line adds triggers for anything attacking their Ward; the Rune Knight's Stone Rune can trigger opportunity attacks on a failed save.<br><br>
+    <strong>Triggers for opportunity attacks:</strong> Moving out of reach (standard). Some class features and Kindred traits add additional opportunity attack triggers.<br><br>
     <strong>Does not trigger:</strong> Teleportation (Misty Step, Star-Metal Stag attunement); Disengage action; being moved by someone else (thrown, pushed, etc.).</div>
   </div>
 </div></div>
@@ -225,11 +225,17 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
     <strong>Temporary hit points:</strong> Some effects grant temporary hit points — a buffer on top of your current total. Temporary hit points is always lost first. Multiple sources of temporary hit points don't stack — take the higher amount.</div>
   </div>
 
+  <div class="rule-block">
+    <span class="rb-label">Resistance, Vulnerability and Immunity</span>
+    <div class="rb-text">Resistance to a damage type halves that damage, rounded down. Vulnerability doubles it. Immunity means you take none.<br><br>
+    Apply any other modifiers first, then resistance, then vulnerability. Two sources of the same resistance count once.</div>
+  </div>
+
   <div class="sec">Death saving throws — What Happens at 0 hit points</div>
   <div class="rule-block">
     <span class="rb-label">The death saving throw Sequence</span>
     <div class="rb-text">When you drop to 0 hit points, you fall unconscious and begin making death saving throws at the start of each of your turns. Roll d20:<br><br>
-    <strong>10 or higher:</strong> Success — record it. Three successes before three failures: you stabilize at 0 hit points and stop making death saving throws (you remain unconscious but are no longer dying).<br>
+    <strong>10 or higher:</strong> Success — record it. Three successes before three failures: you become <strong>Stable</strong>: at 0 hit points and unconscious, but no longer dying, so you stop making death saving throws.<br>
     <strong>9 or lower:</strong> Failure — record it. Three failures before three successes: your thread ends. The character is dead.<br>
     <strong>Natural 20:</strong> Instant success and you regain 1 hit point, regaining consciousness immediately.<br>
     <strong>Natural 1:</strong> Counts as two failures.<br><br>
@@ -244,7 +250,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 
   <div class="rule-block">
     <span class="rb-label">Stabilizing a Downed Creature</span>
-    <div class="rb-text">As an action, a creature within 5 ft can stabilize a downed character with a Medicine check (DC 10). A stabilized character stops making death saving throws but remains unconscious. They regain 1 hit point after 1d4 hours of rest.<br><br>
+    <div class="rb-text">As an action, a creature within 5 ft can stabilize a downed character with a Medicine check (DC 10). A stabilized character is <strong>Stable</strong>: at 0 hit points and unconscious, but no longer dying, with no more death saving throws. Attacks against them have Advantage. Any healing wakes them; otherwise they regain 1 hit point after 1d4 hours.<br><br>
     Some features (the Fated Bond's Shared DC, hit points potions, the Restoration Vanguard's healing) can stabilize without a roll.</div>
   </div>
 
@@ -263,7 +269,7 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--void);color:var(--
 
 <!-- WEAVING IN COMBAT -->
 <div class="panel" id="panel-working"><div class="wrap">
-  <div class="sec">Spellcasting spells in Combat</div>
+  <div class="sec">Casting Spells in Combat</div>
   <div class="rule-block">
     <span class="rb-label">The spell save DC</span>
     <div class="rb-text">Every spell has a spell save DC — the difficulty of expressing it correctly under pressure. For most spellcasting characters:<br><br>
