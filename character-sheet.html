@@ -856,7 +856,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         <div class="attack-table">
           <div class="attack-header">
             <div class="ah-cell">Name / spell</div>
-            <div class="ah-cell" style="text-align:center">Strike Res.</div>
+            <div class="ah-cell" style="text-align:center">Attack</div>
             <div class="ah-cell">Damage / Effect</div>
           </div>
           <div id="attack-rows">
@@ -900,6 +900,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Resonance-Locked</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Aether-Veiled</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Unconscious</span></div>
+          <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Stable</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Blinded</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Will-Severed</span></div>
           <div class="cond-item"><div class="cond-check" onclick="this.classList.toggle('active')"></div><span class="cond-name">Grounded</span></div>
@@ -1196,9 +1197,9 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
         <textarea placeholder="List weapons, armor, tools, and notable items. Include weight if tracking encumbrance."></textarea>
       </div>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:8px">
-        <div class="ward-box"><div class="ward-label">Gold (gp)</div><input class="ward-input" placeholder="—"></div>
-        <div class="ward-box"><div class="ward-label">Silver (sp)</div><input class="ward-input" placeholder="—"></div>
-        <div class="ward-box"><div class="ward-label">Copper (cp)</div><input class="ward-input" placeholder="—"></div>
+        <div class="ward-box"><div class="ward-label">Gold (gm)</div><input class="ward-input" placeholder="—"></div>
+        <div class="ward-box"><div class="ward-label">Silver (sm)</div><input class="ward-input" placeholder="—"></div>
+        <div class="ward-box"><div class="ward-label">Copper (cm)</div><input class="ward-input" placeholder="—"></div>
         <div class="ward-box"><div class="ward-label">Other</div><input class="ward-input" placeholder="—"></div>
       </div>
     </div>
@@ -1206,7 +1207,7 @@ body.dark-mode .lt-circle.failure.filled{background:#c04040}
 
   <!-- THIRD ROW — Notes -->
   <div style="padding:10px 12px;border-top:1px solid var(--rule)">
-    <span class="sec-label">Game Master Notes · Campaign spell slots · Connections</span>
+    <span class="sec-label">Game Master Notes · Campaign Threads · Connections</span>
     <div class="feature-area" style="min-height:60px">
       <textarea placeholder="NPC relationships, quest threads, things the Game Master told you, unresolved bonds, Fated Bond acknowledgment status, your character's known connections to the Ashen Coil or Kallos-Sworn…"></textarea>
     </div>
