@@ -7,4 +7,4 @@ Contents: Combat Rules · Character Sheet.
 
 The full guide, world lore, and campaign material are kept in a separate private repository.
 
-© 2026 Matt. All Rights Reserved.
+© 2026 W Kroboth. All Rights Reserved.
